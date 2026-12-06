@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T22:34:57.502407+01:00",
+  "updatedAt": "2026-12-06T18:42:25.434872+01:00",
   "teams": {
     "senior-a-masc": [
       "/stats/10855.json",
@@ -143,7 +143,8 @@
       "/stats/29224.json",
       "/stats/29235.json",
       "/stats/29239.json",
-      "/stats/29240.json"
+      "/stats/29240.json",
+      "/stats/29245.json"
     ],
     "preinfantil-masc": [
       "/stats/32320.json",
