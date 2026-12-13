@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T01:58:34.290775+01:00",
+  "updatedAt": "2026-12-13T19:06:39.557309+01:00",
   "teams": {
     "senior-a-masc": [
       "/stats/10855.json",
@@ -29,7 +29,8 @@
       "/stats/10568.json",
       "/stats/10574.json",
       "/stats/10586.json",
-      "/stats/10593.json"
+      "/stats/10593.json",
+      "/stats/10599.json"
     ],
     "senior-c-masc": [
       "/stats/10184.json",
@@ -40,7 +41,8 @@
       "/stats/10215.json",
       "/stats/10223.json",
       "/stats/10230.json",
-      "/stats/10237.json"
+      "/stats/10237.json",
+      "/stats/10245.json"
     ],
     "senior-fem": [
       "/stats/14863.json",
@@ -61,7 +63,8 @@
       "/stats/31540.json",
       "/stats/31544.json",
       "/stats/31545.json",
-      "/stats/31550.json"
+      "/stats/31550.json",
+      "/stats/31552.json"
     ],
     "premini-negre-masc": [
       "/stats/34693.json",
@@ -71,7 +74,8 @@
       "/stats/34704.json",
       "/stats/34708.json",
       "/stats/34709.json",
-      "/stats/34714.json"
+      "/stats/34714.json",
+      "/stats/34716.json"
     ],
     "preinfantil-fem": [
       "/stats/27349.json",
@@ -81,7 +85,8 @@
       "/stats/27361.json",
       "/stats/27364.json",
       "/stats/27368.json",
-      "/stats/27369.json"
+      "/stats/27369.json",
+      "/stats/27374.json"
     ],
     "mini-negre-fem": [
       "/stats/28199.json",
@@ -118,7 +123,8 @@
       "/stats/33842.json",
       "/stats/33852.json",
       "/stats/33853.json",
-      "/stats/33855.json"
+      "/stats/33855.json",
+      "/stats/33858.json"
     ],
     "u25-fem": [
       "/stats/24855.json",
@@ -128,7 +134,8 @@
       "/stats/19641.json",
       "/stats/19648.json",
       "/stats/19652.json",
-      "/stats/19658.json"
+      "/stats/19658.json",
+      "/stats/23223.json"
     ],
     "u20-masc": [
       "/stats/19366.json",
@@ -136,7 +143,8 @@
       "/stats/19375.json",
       "/stats/19387.json",
       "/stats/19392.json",
-      "/stats/19398.json"
+      "/stats/19398.json",
+      "/stats/19408.json"
     ],
     "junior-masc": [
       "/stats/29225.json",
@@ -146,7 +154,8 @@
       "/stats/29235.json",
       "/stats/29239.json",
       "/stats/29240.json",
-      "/stats/29245.json"
+      "/stats/29245.json",
+      "/stats/29247.json"
     ],
     "preinfantil-masc": [
       "/stats/32320.json",
@@ -154,7 +163,8 @@
       "/stats/32319.json",
       "/stats/32327.json",
       "/stats/32329.json",
-      "/stats/32330.json"
+      "/stats/32330.json",
+      "/stats/32334.json"
     ],
     "premini-vermell-masc": [
       "/stats/35456.json",
@@ -162,7 +172,8 @@
       "/stats/35459.json",
       "/stats/35453.json",
       "/stats/35463.json",
-      "/stats/35466.json"
+      "/stats/35466.json",
+      "/stats/35468.json"
     ]
   }
 }
