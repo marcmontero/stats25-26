@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T18:42:25.434872+01:00",
+  "updatedAt": "2026-12-13T01:58:34.290775+01:00",
   "teams": {
     "senior-a-masc": [
       "/stats/10855.json",
@@ -50,7 +50,8 @@
       "/stats/14894.json",
       "/stats/14902.json",
       "/stats/14909.json",
-      "/stats/14866.json"
+      "/stats/14866.json",
+      "/stats/14924.json"
     ],
     "infantil-masc": [
       "/stats/31529.json",
@@ -90,7 +91,8 @@
       "/stats/28211.json",
       "/stats/28214.json",
       "/stats/28218.json",
-      "/stats/28219.json"
+      "/stats/28219.json",
+      "/stats/28224.json"
     ],
     "mini-vermell-fem": [
       "/stats/28279.json",
