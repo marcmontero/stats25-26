@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T19:06:39.557309+01:00",
+  "updatedAt": "2026-12-13T22:31:26.257976+01:00",
   "teams": {
     "senior-a-masc": [
       "/stats/10855.json",
@@ -9,7 +9,8 @@
       "/stats/3860.json",
       "/stats/3868.json",
       "/stats/3875.json",
-      "/stats/3882.json"
+      "/stats/3882.json",
+      "/stats/3890.json"
     ],
     "senior-b-masc": [
       "/stats/8546.json",
@@ -20,7 +21,8 @@
       "/stats/8577.json",
       "/stats/8585.json",
       "/stats/8592.json",
-      "/stats/8599.json"
+      "/stats/8599.json",
+      "/stats/8607.json"
     ],
     "u25-masc": [
       "/stats/10547.json",
@@ -114,7 +116,8 @@
       "/stats/30545.json",
       "/stats/30547.json",
       "/stats/30549.json",
-      "/stats/30537.json"
+      "/stats/30537.json",
+      "/stats/30553.json"
     ],
     "mini-masc": [
       "/stats/33843.json",
