@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T01:30:56.535457+01:00",
+  "updatedAt": "2026-12-19T15:56:09.497006+01:00",
   "teams": {
     "senior-a-masc": {
       "standings": [
@@ -18,7 +18,7 @@
             "win",
             "win",
             "win",
-            "win"
+            "loss"
           ],
           "name": "A.E. BADALONÈS - PINTURAS CORBACHO",
           "isUs": true
@@ -38,7 +38,7 @@
             "win",
             "win",
             "win",
-            "win"
+            "loss"
           ],
           "name": "BÀSQUET PB9 'A'",
           "isUs": false
@@ -55,7 +55,7 @@
           "leaguePoints": "17",
           "streak": [
             "win",
-            "win",
+            "loss",
             "loss",
             "loss",
             "loss"
@@ -78,7 +78,7 @@
             "win",
             "win",
             "win",
-            "win"
+            "loss"
           ],
           "name": "LIMA-HORTA BARCELONA",
           "isUs": false
@@ -96,8 +96,8 @@
           "streak": [
             "loss",
             "loss",
-            "loss",
             "win",
+            "loss",
             "loss"
           ],
           "name": "U.E. CLARET B",
@@ -114,11 +114,11 @@
           "pointsAgainst": "751",
           "leaguePoints": "15",
           "streak": [
-            "loss",
             "win",
             "loss",
             "win",
-            "win"
+            "win",
+            "loss"
           ],
           "name": "A.E. SANT ANDREU NATZARET-B",
           "isUs": false
@@ -135,10 +135,10 @@
           "leaguePoints": "14",
           "streak": [
             "loss",
-            "loss",
             "win",
             "win",
-            "win"
+            "win",
+            "loss"
           ],
           "name": "BASKET CORAS",
           "isUs": false
@@ -154,7 +154,7 @@
           "pointsAgainst": "645",
           "leaguePoints": "14",
           "streak": [
-            "win",
+            "loss",
             "loss",
             "loss",
             "loss",
@@ -174,11 +174,11 @@
           "pointsAgainst": "742",
           "leaguePoints": "14",
           "streak": [
-            "win",
             "loss",
             "win",
             "loss",
-            "win"
+            "win",
+            "loss"
           ],
           "name": "KENWOOD JOVENTUT LES CORTS",
           "isUs": false
@@ -195,10 +195,10 @@
           "leaguePoints": "13",
           "streak": [
             "loss",
-            "loss",
             "win",
             "win",
-            "win"
+            "win",
+            "loss"
           ],
           "name": "AE BELLSPORT",
           "isUs": false
@@ -214,8 +214,8 @@
           "pointsAgainst": "617",
           "leaguePoints": "12",
           "streak": [
-            "loss",
             "win",
+            "loss",
             "loss",
             "loss",
             "loss"
@@ -234,9 +234,9 @@
           "pointsAgainst": "755",
           "leaguePoints": "12",
           "streak": [
+            "win",
+            "win",
             "loss",
-            "win",
-            "win",
             "loss",
             "loss"
           ],
@@ -274,7 +274,7 @@
           "pointsAgainst": "722",
           "leaguePoints": "10",
           "streak": [
-            "win",
+            "loss",
             "loss",
             "loss",
             "loss",
@@ -284,7 +284,7 @@
           "isUs": false
         }
       ],
-      "standingsUpdatedAt": "2026-12-14T01:24:42.566379+01:00",
+      "standingsUpdatedAt": "2026-12-19T15:50:07.230849+01:00",
       "matchId": "3897",
       "date": "20/12/2026",
       "time": "12:30",
@@ -308,7 +308,7 @@
           "win",
           "win",
           "win",
-          "win"
+          "loss"
         ]
       },
       "opponentStanding": {
@@ -324,28 +324,11 @@
         "streak": [
           "loss",
           "loss",
-          "loss",
           "win",
+          "loss",
           "loss"
         ]
       },
-      "opponentTopScorers": [
-        {
-          "name": "MARCEL BARRANCO MARTÍ",
-          "dorsal": "12",
-          "points": 12
-        },
-        {
-          "name": "ALEX DEL VALLE ALONSO",
-          "dorsal": "1",
-          "points": 11
-        },
-        {
-          "name": "XAVIER MASDEU PONS",
-          "dorsal": "66",
-          "points": 9
-        }
-      ],
       "opponentSeason": {
         "season": "2026-2027",
         "category": "C.C. SEGONA CATEGORIA MASCULINA",
@@ -646,7 +629,7 @@
             "win",
             "win",
             "win",
-            "win"
+            "loss"
           ],
           "name": "A.E. BADALONÈS - PINTURAS CORBACHO",
           "isUs": true
@@ -664,9 +647,9 @@
           "streak": [
             "win",
             "win",
-            "win",
             "loss",
-            "win"
+            "win",
+            "loss"
           ],
           "name": "BC SANT JOAN DESPI B",
           "isUs": false
@@ -683,10 +666,10 @@
           "leaguePoints": "17",
           "streak": [
             "win",
-            "win",
             "loss",
             "win",
-            "win"
+            "win",
+            "loss"
           ],
           "name": "BASQUET LLOR",
           "isUs": false
@@ -703,17 +686,37 @@
           "leaguePoints": "17",
           "streak": [
             "win",
-            "win",
             "loss",
             "win",
-            "win"
+            "win",
+            "loss"
           ],
           "name": "ESCOLAPIS SARRIÀ B",
           "isUs": false
         },
         {
-          "teamId": "89081",
+          "teamId": "89416",
           "rank": "5",
+          "played": "10",
+          "won": "6",
+          "lost": "4",
+          "notPresented": "0",
+          "pointsFor": "633",
+          "pointsAgainst": "632",
+          "leaguePoints": "16",
+          "streak": [
+            "win",
+            "loss",
+            "win",
+            "loss",
+            "loss"
+          ],
+          "name": "MEDIBAIX - CB GAVÀ",
+          "isUs": false
+        },
+        {
+          "teamId": "89081",
+          "rank": "6",
           "played": "10",
           "won": "6",
           "lost": "4",
@@ -723,32 +726,12 @@
           "leaguePoints": "16",
           "streak": [
             "loss",
-            "loss",
             "win",
             "win",
-            "win"
-          ],
-          "name": "AEEC CULTURAL BADALONA",
-          "isUs": false
-        },
-        {
-          "teamId": "89416",
-          "rank": "6",
-          "played": "9",
-          "won": "6",
-          "lost": "3",
-          "notPresented": "0",
-          "pointsFor": "566",
-          "pointsAgainst": "562",
-          "leaguePoints": "15",
-          "streak": [
-            "loss",
-            "win",
-            "loss",
             "win",
             "loss"
           ],
-          "name": "MEDIBAIX - CB GAVÀ",
+          "name": "AEEC CULTURAL BADALONA",
           "isUs": false
         },
         {
@@ -762,9 +745,9 @@
           "pointsAgainst": "659",
           "leaguePoints": "15",
           "streak": [
-            "win",
             "loss",
             "win",
+            "loss",
             "loss",
             "loss"
           ],
@@ -782,11 +765,11 @@
           "pointsAgainst": "713",
           "leaguePoints": "14",
           "streak": [
-            "loss",
             "win",
             "win",
             "loss",
-            "win"
+            "win",
+            "loss"
           ],
           "name": "BF CORNELLÀ - GPC",
           "isUs": false
@@ -803,8 +786,8 @@
           "leaguePoints": "14",
           "streak": [
             "loss",
-            "loss",
             "win",
+            "loss",
             "loss",
             "loss"
           ],
@@ -823,10 +806,10 @@
           "leaguePoints": "14",
           "streak": [
             "win",
+            "loss",
+            "loss",
             "win",
-            "loss",
-            "loss",
-            "win"
+            "loss"
           ],
           "name": "CE LA MARINA B",
           "isUs": false
@@ -844,16 +827,36 @@
           "streak": [
             "loss",
             "loss",
-            "loss",
             "win",
+            "loss",
             "loss"
           ],
           "name": "CENTRE CATÒLIC L'H B",
           "isUs": false
         },
         {
-          "teamId": "90619",
+          "teamId": "89076",
           "rank": "12",
+          "played": "10",
+          "won": "2",
+          "lost": "8",
+          "notPresented": "0",
+          "pointsFor": "603",
+          "pointsAgainst": "679",
+          "leaguePoints": "12",
+          "streak": [
+            "loss",
+            "win",
+            "loss",
+            "loss",
+            "loss"
+          ],
+          "name": "CB MONTPEDRÓS",
+          "isUs": false
+        },
+        {
+          "teamId": "90619",
+          "rank": "13",
           "played": "10",
           "won": "2",
           "lost": "8",
@@ -864,8 +867,8 @@
           "streak": [
             "loss",
             "loss",
-            "loss",
             "win",
+            "loss",
             "loss"
           ],
           "name": "OPENLLAR VILÀBASQUET VILADECANS SMB",
@@ -873,7 +876,7 @@
         },
         {
           "teamId": "91095",
-          "rank": "13",
+          "rank": "14",
           "played": "10",
           "won": "2",
           "lost": "8",
@@ -890,29 +893,9 @@
           ],
           "name": "CLUB ESPORTIU DIAGONAL MAR B",
           "isUs": false
-        },
-        {
-          "teamId": "89076",
-          "rank": "14",
-          "played": "9",
-          "won": "1",
-          "lost": "8",
-          "notPresented": "0",
-          "pointsFor": "533",
-          "pointsAgainst": "612",
-          "leaguePoints": "10",
-          "streak": [
-            "win",
-            "loss",
-            "loss",
-            "loss",
-            "loss"
-          ],
-          "name": "CB MONTPEDRÓS",
-          "isUs": false
         }
       ],
-      "standingsUpdatedAt": "2026-12-14T01:25:00.413794+01:00",
+      "standingsUpdatedAt": "2026-12-19T15:50:18.288000+01:00",
       "matchId": "8613",
       "date": "20/12/2026",
       "time": "16:00",
@@ -936,7 +919,7 @@
           "win",
           "win",
           "win",
-          "win"
+          "loss"
         ]
       },
       "opponentStanding": {
@@ -950,30 +933,13 @@
         "pointsAgainst": "713",
         "leaguePoints": "14",
         "streak": [
-          "loss",
           "win",
           "win",
           "loss",
-          "win"
+          "win",
+          "loss"
         ]
       },
-      "opponentTopScorers": [
-        {
-          "name": "JOAN CARLES GOMEZ SORIANO",
-          "dorsal": "5",
-          "points": 16
-        },
-        {
-          "name": "GERSON DAVID RODAS RUIZ",
-          "dorsal": "21",
-          "points": 13
-        },
-        {
-          "name": "ORIOL MÁRQUEZ MARTÍN",
-          "dorsal": "2",
-          "points": 12
-        }
-      ],
       "opponentSeason": {
         "season": "2026-2027",
         "category": "1A. TERRITORIAL SÈNIOR MASCULÍ",
@@ -1228,11 +1194,11 @@
           "pointsAgainst": "603",
           "leaguePoints": "18",
           "streak": [
-            "loss",
             "win",
             "win",
             "win",
-            "win"
+            "win",
+            "loss"
           ],
           "name": "AUTOCORB - AEB LA PALMA B",
           "isUs": false
@@ -1248,11 +1214,11 @@
           "pointsAgainst": "636",
           "leaguePoints": "17",
           "streak": [
-            "win",
             "loss",
             "win",
             "loss",
-            "win"
+            "win",
+            "loss"
           ],
           "name": "CB JOVENTUT CASTELLDEFELS",
           "isUs": false
@@ -1268,11 +1234,11 @@
           "pointsAgainst": "499",
           "leaguePoints": "16",
           "streak": [
+            "loss",
+            "loss",
+            "loss",
             "win",
-            "loss",
-            "loss",
-            "loss",
-            "win"
+            "loss"
           ],
           "name": "U.E. GAUDI-FORUS SARDENYA BLANC",
           "isUs": false
@@ -1290,7 +1256,7 @@
           "streak": [
             "win",
             "win",
-            "win",
+            "loss",
             "loss",
             "loss"
           ],
@@ -1309,10 +1275,10 @@
           "leaguePoints": "15",
           "streak": [
             "win",
+            "loss",
+            "loss",
             "win",
-            "loss",
-            "loss",
-            "win"
+            "loss"
           ],
           "name": "AE LES CORTS-UBAE",
           "isUs": false
@@ -1328,11 +1294,11 @@
           "pointsAgainst": "587",
           "leaguePoints": "15",
           "streak": [
-            "win",
             "loss",
             "loss",
             "win",
-            "win"
+            "win",
+            "loss"
           ],
           "name": "ADE FUSTER",
           "isUs": false
@@ -1348,11 +1314,11 @@
           "pointsAgainst": "604",
           "leaguePoints": "15",
           "streak": [
-            "loss",
             "win",
             "loss",
             "win",
-            "win"
+            "win",
+            "loss"
           ],
           "name": "CB PEDAGOGIUM",
           "isUs": false
@@ -1369,7 +1335,7 @@
           "leaguePoints": "15",
           "streak": [
             "win",
-            "win",
+            "loss",
             "loss",
             "loss",
             "loss"
@@ -1388,9 +1354,9 @@
           "pointsAgainst": "520",
           "leaguePoints": "14",
           "streak": [
+            "win",
+            "win",
             "loss",
-            "win",
-            "win",
             "loss",
             "loss"
           ],
@@ -1409,10 +1375,10 @@
           "leaguePoints": "14",
           "streak": [
             "loss",
-            "loss",
             "win",
             "win",
-            "win"
+            "win",
+            "loss"
           ],
           "name": "C.B. BEGUES A",
           "isUs": false
@@ -1430,8 +1396,8 @@
           "streak": [
             "loss",
             "loss",
-            "loss",
             "win",
+            "loss",
             "loss"
           ],
           "name": "CB IPSI C",
@@ -1449,9 +1415,9 @@
           "leaguePoints": "13",
           "streak": [
             "win",
-            "win",
             "loss",
             "win",
+            "loss",
             "loss"
           ],
           "name": "A.E. BADALONÈS - PINTURAS CORBACHO",
@@ -1489,8 +1455,8 @@
           "leaguePoints": "11",
           "streak": [
             "loss",
-            "loss",
             "win",
+            "loss",
             "loss",
             "loss"
           ],
@@ -1498,7 +1464,7 @@
           "isUs": false
         }
       ],
-      "standingsUpdatedAt": "2026-12-14T01:25:18.511967+01:00",
+      "standingsUpdatedAt": "2026-12-19T15:50:29.566567+01:00",
       "matchId": "10251",
       "date": "20/12/2026",
       "time": "17:45",
@@ -1519,9 +1485,9 @@
         "leaguePoints": "13",
         "streak": [
           "win",
-          "win",
           "loss",
           "win",
+          "loss",
           "loss"
         ]
       },
@@ -1536,30 +1502,13 @@
         "pointsAgainst": "520",
         "leaguePoints": "14",
         "streak": [
+          "win",
+          "win",
           "loss",
-          "win",
-          "win",
           "loss",
           "loss"
         ]
       },
-      "opponentTopScorers": [
-        {
-          "name": "DANIEL CEJAS CASTILLA",
-          "dorsal": "23",
-          "points": 15
-        },
-        {
-          "name": "DIEGO TORRAS BALCELLS",
-          "dorsal": "24",
-          "points": 10
-        },
-        {
-          "name": "POL MORENO MENA",
-          "dorsal": "41",
-          "points": 9
-        }
-      ],
       "opponentSeason": {
         "season": "2026-2027",
         "category": "2A. TERRITORIAL SÈNIOR MASCULÍ",
@@ -1818,7 +1767,7 @@
             "win",
             "win",
             "win",
-            "win"
+            "loss"
           ],
           "name": "SANT IGNASI",
           "isUs": false
@@ -1835,10 +1784,10 @@
           "leaguePoints": "15",
           "streak": [
             "loss",
-            "loss",
             "win",
             "loss",
-            "win"
+            "win",
+            "loss"
           ],
           "name": "C.E.LAIETÀ - ASCENSORES ENINTER - B",
           "isUs": false
@@ -1855,10 +1804,10 @@
           "leaguePoints": "15",
           "streak": [
             "loss",
-            "loss",
             "win",
             "loss",
-            "win"
+            "win",
+            "loss"
           ],
           "name": "A.BÀSQUET BUFALÀ",
           "isUs": false
@@ -1897,7 +1846,7 @@
             "win",
             "win",
             "win",
-            "win",
+            "loss",
             "loss"
           ],
           "name": "CB VILA DE MONTORNÈS",
@@ -1915,9 +1864,9 @@
           "leaguePoints": "14",
           "streak": [
             "win",
-            "win",
             "loss",
             "win",
+            "loss",
             "loss"
           ],
           "name": "BASQUET NEUS",
@@ -1935,10 +1884,10 @@
           "leaguePoints": "14",
           "streak": [
             "win",
-            "win",
             "loss",
             "win",
-            "win"
+            "win",
+            "loss"
           ],
           "name": "CB MANLLEU CENTRE MÈDIC",
           "isUs": false
@@ -1954,11 +1903,11 @@
           "pointsAgainst": "572",
           "leaguePoints": "14",
           "streak": [
-            "win",
             "loss",
             "win",
             "win",
-            "win"
+            "win",
+            "loss"
           ],
           "name": "AB PREMIÀ",
           "isUs": false
@@ -1975,9 +1924,9 @@
           "leaguePoints": "13",
           "streak": [
             "win",
-            "win",
             "loss",
             "win",
+            "loss",
             "loss"
           ],
           "name": "BC SANT JOAN DESPI C",
@@ -2014,10 +1963,10 @@
           "pointsAgainst": "629",
           "leaguePoints": "11",
           "streak": [
-            "loss",
             "win",
             "loss",
             "win",
+            "loss",
             "loss"
           ],
           "name": "CLUB BÀSQUET ARGENTONA",
@@ -2034,8 +1983,8 @@
           "pointsAgainst": "589",
           "leaguePoints": "10",
           "streak": [
-            "loss",
             "win",
+            "loss",
             "loss",
             "loss",
             "loss"
@@ -2064,7 +2013,7 @@
           "isUs": false
         }
       ],
-      "standingsUpdatedAt": "2026-12-14T01:25:36.643324+01:00",
+      "standingsUpdatedAt": "2026-12-19T15:50:40.325941+01:00",
       "matchId": "10550",
       "date": "19/12/2026",
       "time": "16:00",
@@ -2103,29 +2052,12 @@
         "leaguePoints": "14",
         "streak": [
           "win",
-          "win",
           "loss",
           "win",
-          "win"
+          "win",
+          "loss"
         ]
       },
-      "opponentTopScorers": [
-        {
-          "name": "ORIOL TAMBORERO DURAN",
-          "dorsal": "10",
-          "points": 24
-        },
-        {
-          "name": "MARC LÓPEZ ROMERO",
-          "dorsal": "15",
-          "points": 16
-        },
-        {
-          "name": "GIL CODINA ERRA",
-          "dorsal": "33",
-          "points": 10
-        }
-      ],
       "opponentSeason": {
         "season": "2026-2027",
         "category": "C.C. SOTS-25 MASCULÍ NIVELL A",
@@ -2384,7 +2316,7 @@
             "win",
             "win",
             "win",
-            "win"
+            "loss"
           ],
           "name": "U.E. CLARET C",
           "isUs": false
@@ -2402,9 +2334,9 @@
           "streak": [
             "win",
             "win",
-            "win",
             "loss",
-            "win"
+            "win",
+            "loss"
           ],
           "name": "CEB SANT JORDI BLAU",
           "isUs": false
@@ -2420,10 +2352,10 @@
           "pointsAgainst": "591",
           "leaguePoints": "16",
           "streak": [
-            "loss",
             "win",
             "loss",
             "win",
+            "loss",
             "loss"
           ],
           "name": "CB CIUTAT VELLA",
@@ -2440,11 +2372,11 @@
           "pointsAgainst": "574",
           "leaguePoints": "16",
           "streak": [
-            "win",
             "loss",
             "win",
             "loss",
-            "win"
+            "win",
+            "loss"
           ],
           "name": "JESUÏTES CASP",
           "isUs": false
@@ -2460,10 +2392,10 @@
           "pointsAgainst": "575",
           "leaguePoints": "16",
           "streak": [
+            "win",
+            "win",
+            "win",
             "loss",
-            "win",
-            "win",
-            "win",
             "loss"
           ],
           "name": "UER PINEDA DE MAR",
@@ -2482,7 +2414,7 @@
           "streak": [
             "win",
             "win",
-            "win",
+            "loss",
             "loss",
             "loss"
           ],
@@ -2500,11 +2432,11 @@
           "pointsAgainst": "574",
           "leaguePoints": "15",
           "streak": [
-            "loss",
             "win",
             "loss",
             "win",
-            "win"
+            "win",
+            "loss"
           ],
           "name": "BÀSQUET PB9 - U20M",
           "isUs": false
@@ -2520,7 +2452,7 @@
           "pointsAgainst": "555",
           "leaguePoints": "13",
           "streak": [
-            "win",
+            "loss",
             "loss",
             "loss",
             "loss",
@@ -2540,10 +2472,10 @@
           "pointsAgainst": "597",
           "leaguePoints": "12",
           "streak": [
-            "win",
             "loss",
             "loss",
             "win",
+            "loss",
             "loss"
           ],
           "name": "CB LES FRANQUESES A  S20 M",
@@ -2561,8 +2493,8 @@
           "leaguePoints": "11",
           "streak": [
             "loss",
-            "loss",
             "win",
+            "loss",
             "loss",
             "loss"
           ],
@@ -2603,14 +2535,14 @@
             "loss",
             "loss",
             "loss",
-            "loss",
-            "win"
+            "win",
+            "loss"
           ],
           "name": "A.E. BADALONÈS - PINTURAS CORBACHO",
           "isUs": true
         }
       ],
-      "standingsUpdatedAt": "2026-12-14T01:25:54.245591+01:00",
+      "standingsUpdatedAt": "2026-12-19T15:50:51.674537+01:00",
       "matchId": "19354",
       "date": "19/12/2026",
       "time": "17:45",
@@ -2633,8 +2565,8 @@
           "loss",
           "loss",
           "loss",
-          "loss",
-          "win"
+          "win",
+          "loss"
         ]
       },
       "opponentStanding": {
@@ -2648,30 +2580,13 @@
         "pointsAgainst": "555",
         "leaguePoints": "13",
         "streak": [
-          "win",
+          "loss",
           "loss",
           "loss",
           "loss",
           "loss"
         ]
       },
-      "opponentTopScorers": [
-        {
-          "name": "BIEL CHAMIZO VALLE",
-          "dorsal": "77",
-          "points": 14
-        },
-        {
-          "name": "DENNIS MUÑOZ BORRELL",
-          "dorsal": "11",
-          "points": 9
-        },
-        {
-          "name": "ROC SELLENT MONTE",
-          "dorsal": "7",
-          "points": 8
-        }
-      ],
       "opponentSeason": {
         "season": "2026-2027",
         "category": "C.C. SOTS-20 MASCULÍ NIVELL A-1",
@@ -2904,18 +2819,18 @@
         {
           "teamId": "90819",
           "rank": "1",
-          "played": "9",
-          "won": "8",
+          "played": "10",
+          "won": "9",
           "lost": "1",
           "notPresented": "0",
-          "pointsFor": "527",
-          "pointsAgainst": "416",
-          "leaguePoints": "17",
+          "pointsFor": "587",
+          "pointsAgainst": "460",
+          "leaguePoints": "19",
           "streak": [
             "win",
             "win",
-            "win",
             "loss",
+            "win",
             "win"
           ],
           "name": "BÀSQUET SANT FOST",
@@ -2932,11 +2847,11 @@
           "pointsAgainst": "413",
           "leaguePoints": "16",
           "streak": [
-            "loss",
             "win",
             "win",
             "win",
-            "win"
+            "win",
+            "loss"
           ],
           "name": "BASQUET NEUS B",
           "isUs": false
@@ -2944,18 +2859,18 @@
         {
           "teamId": "92094",
           "rank": "3",
-          "played": "9",
+          "played": "10",
           "won": "4",
-          "lost": "5",
+          "lost": "6",
           "notPresented": "0",
-          "pointsFor": "519",
-          "pointsAgainst": "490",
-          "leaguePoints": "13",
+          "pointsFor": "563",
+          "pointsAgainst": "550",
+          "leaguePoints": "14",
           "streak": [
             "loss",
+            "win",
+            "win",
             "loss",
-            "win",
-            "win",
             "loss"
           ],
           "name": "CN CALDES BLANC",
@@ -2973,10 +2888,10 @@
           "leaguePoints": "13",
           "streak": [
             "win",
-            "win",
             "loss",
             "win",
-            "win"
+            "win",
+            "loss"
           ],
           "name": "A.E. BADALONÈS - PINTURAS CORBACHO",
           "isUs": true
@@ -2992,7 +2907,7 @@
           "pointsAgainst": "437",
           "leaguePoints": "12",
           "streak": [
-            "win",
+            "loss",
             "loss",
             "loss",
             "loss",
@@ -3022,7 +2937,7 @@
           "isUs": false
         }
       ],
-      "standingsUpdatedAt": "2026-12-14T01:26:11.751393+01:00",
+      "standingsUpdatedAt": "2026-12-19T15:51:02.543252+01:00",
       "matchId": "29250",
       "date": "20/12/2026",
       "time": "16:00",
@@ -3043,10 +2958,10 @@
         "leaguePoints": "13",
         "streak": [
           "win",
-          "win",
           "loss",
           "win",
-          "win"
+          "win",
+          "loss"
         ]
       },
       "opponentStanding": {
@@ -3060,30 +2975,13 @@
         "pointsAgainst": "413",
         "leaguePoints": "16",
         "streak": [
-          "loss",
           "win",
           "win",
           "win",
-          "win"
+          "win",
+          "loss"
         ]
       },
-      "opponentTopScorers": [
-        {
-          "name": "LEO BAENA TORRES",
-          "dorsal": "11",
-          "points": 13
-        },
-        {
-          "name": "ERIC JIMENEZ SANCHIS",
-          "dorsal": "23",
-          "points": 13
-        },
-        {
-          "name": "JOSE ESTEVEZ GONZALEZ",
-          "dorsal": "1",
-          "points": 7
-        }
-      ],
       "opponentSeason": {
         "season": "2026-2027",
         "category": "C.T. JÚNIOR MASCULÍ PROMOCIÓ",
@@ -3386,20 +3284,34 @@
         {
           "teamId": "94203",
           "rank": "3",
-          "played": "7",
-          "won": "3",
+          "played": "8",
+          "won": "4",
           "lost": "4",
           "notPresented": "0",
-          "pointsFor": "404",
-          "pointsAgainst": "386",
-          "leaguePoints": "10",
+          "pointsFor": "466",
+          "pointsAgainst": "423",
+          "leaguePoints": "12",
           "streak": [],
           "name": "CB LES FRANQUESES NEGRE",
           "isUs": false
         },
         {
-          "teamId": "91629",
+          "teamId": "91621",
           "rank": "4",
+          "played": "8",
+          "won": "1",
+          "lost": "7",
+          "notPresented": "0",
+          "pointsFor": "262",
+          "pointsAgainst": "553",
+          "leaguePoints": "9",
+          "streak": [],
+          "name": "CB BOET MATARÓ TARONJA",
+          "isUs": false
+        },
+        {
+          "teamId": "91629",
+          "rank": "5",
           "played": "7",
           "won": "1",
           "lost": "6",
@@ -3410,23 +3322,9 @@
           "streak": [],
           "name": "A. BÀSQUET BUFALÀ LILA",
           "isUs": false
-        },
-        {
-          "teamId": "91621",
-          "rank": "5",
-          "played": "7",
-          "won": "1",
-          "lost": "6",
-          "notPresented": "0",
-          "pointsFor": "225",
-          "pointsAgainst": "491",
-          "leaguePoints": "8",
-          "streak": [],
-          "name": "CB BOET MATARÓ TARONJA",
-          "isUs": false
         }
       ],
-      "standingsUpdatedAt": "2026-12-14T01:26:29.501133+01:00",
+      "standingsUpdatedAt": "2026-12-19T15:51:13.309828+01:00",
       "matchId": "30555",
       "date": "20/12/2026",
       "time": "16:00",
@@ -3449,7 +3347,7 @@
       },
       "opponentStanding": {
         "teamId": "91629",
-        "rank": "4",
+        "rank": "5",
         "played": "7",
         "won": "1",
         "lost": "6",
@@ -3475,8 +3373,22 @@
     "infantil-masc": {
       "standings": [
         {
-          "teamId": "88826",
+          "teamId": "94216",
           "rank": "1",
+          "played": "10",
+          "won": "8",
+          "lost": "2",
+          "notPresented": "0",
+          "pointsFor": "691",
+          "pointsAgainst": "511",
+          "leaguePoints": "18",
+          "streak": [],
+          "name": "EB CIUTAT VELLA (AECV) A",
+          "isUs": false
+        },
+        {
+          "teamId": "88826",
+          "rank": "2",
           "played": "9",
           "won": "8",
           "lost": "1",
@@ -3487,20 +3399,6 @@
           "streak": [],
           "name": "A.E. BADALONÈS - PINTURAS CORBACHO",
           "isUs": true
-        },
-        {
-          "teamId": "94216",
-          "rank": "2",
-          "played": "9",
-          "won": "8",
-          "lost": "1",
-          "notPresented": "0",
-          "pointsFor": "630",
-          "pointsAgainst": "447",
-          "leaguePoints": "17",
-          "streak": [],
-          "name": "EB CIUTAT VELLA (AECV) A",
-          "isUs": false
         },
         {
           "teamId": "88809",
@@ -3517,8 +3415,22 @@
           "isUs": false
         },
         {
-          "teamId": "89447",
+          "teamId": "89138",
           "rank": "4",
+          "played": "10",
+          "won": "4",
+          "lost": "6",
+          "notPresented": "0",
+          "pointsFor": "643",
+          "pointsAgainst": "676",
+          "leaguePoints": "14",
+          "streak": [],
+          "name": "U. B. LLEFIÀ",
+          "isUs": false
+        },
+        {
+          "teamId": "89447",
+          "rank": "5",
           "played": "9",
           "won": "3",
           "lost": "6",
@@ -3528,20 +3440,6 @@
           "leaguePoints": "12",
           "streak": [],
           "name": "UB SANT ADRIA BLAU",
-          "isUs": false
-        },
-        {
-          "teamId": "89138",
-          "rank": "5",
-          "played": "9",
-          "won": "3",
-          "lost": "6",
-          "notPresented": "0",
-          "pointsFor": "579",
-          "pointsAgainst": "615",
-          "leaguePoints": "12",
-          "streak": [],
-          "name": "U. B. LLEFIÀ",
           "isUs": false
         },
         {
@@ -3559,7 +3457,7 @@
           "isUs": false
         }
       ],
-      "standingsUpdatedAt": "2026-12-14T01:26:40.032290+01:00",
+      "standingsUpdatedAt": "2026-12-19T15:51:24.269006+01:00",
       "matchId": "31555",
       "date": "19/12/2026",
       "time": "17:15",
@@ -3570,7 +3468,7 @@
       "venueAddress": "GINESTA S/N, PARC DELS PINS",
       "ownStanding": {
         "teamId": "88826",
-        "rank": "1",
+        "rank": "2",
         "played": "9",
         "won": "8",
         "lost": "1",
@@ -3608,31 +3506,31 @@
     "preinfantil-masc": {
       "standings": [
         {
-          "teamId": "89553",
+          "teamId": "92470",
           "rank": "1",
-          "played": "7",
+          "played": "8",
           "won": "7",
-          "lost": "0",
+          "lost": "1",
           "notPresented": "0",
-          "pointsFor": "433",
-          "pointsAgainst": "236",
-          "leaguePoints": "14",
+          "pointsFor": "564",
+          "pointsAgainst": "324",
+          "leaguePoints": "15",
           "streak": [],
-          "name": "ADSMURAI - UE.MONTGAT",
+          "name": "CB PARETS",
           "isUs": false
         },
         {
-          "teamId": "92470",
+          "teamId": "89553",
           "rank": "2",
-          "played": "7",
-          "won": "6",
+          "played": "8",
+          "won": "7",
           "lost": "1",
           "notPresented": "0",
-          "pointsFor": "512",
+          "pointsFor": "469",
           "pointsAgainst": "288",
-          "leaguePoints": "13",
+          "leaguePoints": "15",
           "streak": [],
-          "name": "CB PARETS",
+          "name": "ADSMURAI - UE.MONTGAT",
           "isUs": false
         },
         {
@@ -3678,7 +3576,7 @@
           "isUs": false
         }
       ],
-      "standingsUpdatedAt": "2026-12-14T01:26:50.399282+01:00",
+      "standingsUpdatedAt": "2026-12-19T15:51:34.806200+01:00",
       "matchId": "32337",
       "date": "20/12/2026",
       "time": "09:00",
@@ -3729,13 +3627,13 @@
         {
           "teamId": "90913",
           "rank": "1",
-          "played": "7",
-          "won": "7",
+          "played": "8",
+          "won": "8",
           "lost": "0",
           "notPresented": "0",
-          "pointsFor": "523",
-          "pointsAgainst": "248",
-          "leaguePoints": "14",
+          "pointsFor": "581",
+          "pointsAgainst": "290",
+          "leaguePoints": "16",
           "streak": [],
           "name": "UB MIR B",
           "isUs": false
@@ -3757,13 +3655,13 @@
         {
           "teamId": "94380",
           "rank": "3",
-          "played": "7",
+          "played": "8",
           "won": "4",
-          "lost": "3",
+          "lost": "4",
           "notPresented": "0",
-          "pointsFor": "413",
-          "pointsAgainst": "361",
-          "leaguePoints": "11",
+          "pointsFor": "455",
+          "pointsAgainst": "419",
+          "leaguePoints": "12",
           "streak": [],
           "name": "CB VILA DE MONTORNÈS",
           "isUs": false
@@ -3771,13 +3669,13 @@
         {
           "teamId": "91296",
           "rank": "4",
-          "played": "7",
-          "won": "1",
+          "played": "8",
+          "won": "2",
           "lost": "6",
           "notPresented": "0",
-          "pointsFor": "321",
-          "pointsAgainst": "455",
-          "leaguePoints": "8",
+          "pointsFor": "386",
+          "pointsAgainst": "505",
+          "leaguePoints": "10",
           "streak": [],
           "name": "RIO LOGISTIC CB LLIÇÀ D'AMUNT",
           "isUs": false
@@ -3785,19 +3683,19 @@
         {
           "teamId": "89770",
           "rank": "5",
-          "played": "7",
+          "played": "8",
           "won": "0",
-          "lost": "7",
+          "lost": "8",
           "notPresented": "0",
-          "pointsFor": "247",
-          "pointsAgainst": "537",
-          "leaguePoints": "7",
+          "pointsFor": "297",
+          "pointsAgainst": "602",
+          "leaguePoints": "8",
           "streak": [],
           "name": "AULA EDUCACIÓ - UE BÀSQUET MARTORELLES MIXTE",
           "isUs": false
         }
       ],
-      "standingsUpdatedAt": "2026-12-14T01:27:00.531093+01:00",
+      "standingsUpdatedAt": "2026-12-19T15:51:45.806985+01:00",
       "matchId": "44416",
       "date": "27/12/2026",
       "time": "08:45",
@@ -3838,20 +3736,34 @@
         {
           "teamId": "94381",
           "rank": "2",
-          "played": "9",
-          "won": "7",
+          "played": "10",
+          "won": "8",
           "lost": "2",
           "notPresented": "0",
-          "pointsFor": "630",
-          "pointsAgainst": "458",
-          "leaguePoints": "16",
+          "pointsFor": "705",
+          "pointsAgainst": "531",
+          "leaguePoints": "18",
           "streak": [],
           "name": "CB CALELLA VERD",
           "isUs": false
         },
         {
-          "teamId": "94407",
+          "teamId": "88835",
           "rank": "3",
+          "played": "10",
+          "won": "5",
+          "lost": "5",
+          "notPresented": "0",
+          "pointsFor": "541",
+          "pointsAgainst": "627",
+          "leaguePoints": "15",
+          "streak": [],
+          "name": "A.E. BADALONÈS NEGRE - PINTURAS CORBACHO",
+          "isUs": true
+        },
+        {
+          "teamId": "94407",
+          "rank": "4",
           "played": "9",
           "won": "5",
           "lost": "4",
@@ -3864,29 +3776,15 @@
           "isUs": false
         },
         {
-          "teamId": "88835",
-          "rank": "4",
-          "played": "9",
-          "won": "5",
-          "lost": "4",
-          "notPresented": "0",
-          "pointsFor": "468",
-          "pointsAgainst": "552",
-          "leaguePoints": "14",
-          "streak": [],
-          "name": "A.E. BADALONÈS NEGRE - PINTURAS CORBACHO",
-          "isUs": true
-        },
-        {
           "teamId": "89607",
           "rank": "5",
-          "played": "9",
-          "won": "1",
+          "played": "10",
+          "won": "2",
           "lost": "8",
           "notPresented": "0",
-          "pointsFor": "375",
-          "pointsAgainst": "671",
-          "leaguePoints": "10",
+          "pointsFor": "443",
+          "pointsAgainst": "727",
+          "leaguePoints": "12",
           "streak": [],
           "name": "JOVENTUT BADALONA B",
           "isUs": false
@@ -3894,19 +3792,19 @@
         {
           "teamId": "89159",
           "rank": "6",
-          "played": "9",
+          "played": "10",
           "won": "0",
-          "lost": "9",
+          "lost": "10",
           "notPresented": "0",
-          "pointsFor": "384",
-          "pointsAgainst": "679",
-          "leaguePoints": "9",
+          "pointsFor": "440",
+          "pointsAgainst": "747",
+          "leaguePoints": "10",
           "streak": [],
           "name": "U. B. LLEFIÀ A",
           "isUs": false
         }
       ],
-      "standingsUpdatedAt": "2026-12-14T01:27:03.341205+01:00",
+      "standingsUpdatedAt": "2026-12-19T15:51:48.783800+01:00",
       "matchId": "34719",
       "date": "19/12/2026",
       "time": "09:00",
@@ -3917,37 +3815,37 @@
       "venueAddress": "SANT JAUME, 231 (PARC DALMAU)",
       "ownStanding": {
         "teamId": "88835",
-        "rank": "4",
-        "played": "9",
+        "rank": "3",
+        "played": "10",
         "won": "5",
-        "lost": "4",
+        "lost": "5",
         "notPresented": "0",
-        "pointsFor": "468",
-        "pointsAgainst": "552",
-        "leaguePoints": "14",
+        "pointsFor": "541",
+        "pointsAgainst": "627",
+        "leaguePoints": "15",
         "streak": []
       },
       "opponentStanding": {
         "teamId": "94381",
         "rank": "2",
-        "played": "9",
-        "won": "7",
+        "played": "10",
+        "won": "8",
         "lost": "2",
         "notPresented": "0",
-        "pointsFor": "630",
-        "pointsAgainst": "458",
-        "leaguePoints": "16",
+        "pointsFor": "705",
+        "pointsAgainst": "531",
+        "leaguePoints": "18",
         "streak": []
       },
       "opponentSeason": {
         "season": "2026-2027",
         "category": "C.T. PRE-MINI MASCULÍ",
         "venueName": "PAVELLO MUNICIPAL CALELLA",
-        "gamesPlayed": 9,
-        "wins": 7,
+        "gamesPlayed": 10,
+        "wins": 8,
         "losses": 2,
-        "avgPointsFor": 71.7,
-        "avgPointsAgainst": 51.1,
+        "avgPointsFor": 72.0,
+        "avgPointsAgainst": 53.3,
         "topScorers": [],
         "roster": []
       }
@@ -3957,13 +3855,13 @@
         {
           "teamId": "91072",
           "rank": "1",
-          "played": "7",
-          "won": "7",
+          "played": "8",
+          "won": "8",
           "lost": "0",
           "notPresented": "0",
-          "pointsFor": "456",
-          "pointsAgainst": "173",
-          "leaguePoints": "14",
+          "pointsFor": "516",
+          "pointsAgainst": "206",
+          "leaguePoints": "16",
           "streak": [],
           "name": "SE LA SALLE BONANOVA NEGRE",
           "isUs": false
@@ -3985,13 +3883,13 @@
         {
           "teamId": "88838",
           "rank": "3",
-          "played": "7",
+          "played": "8",
           "won": "3",
-          "lost": "4",
+          "lost": "5",
           "notPresented": "0",
-          "pointsFor": "279",
-          "pointsAgainst": "354",
-          "leaguePoints": "10",
+          "pointsFor": "312",
+          "pointsAgainst": "414",
+          "leaguePoints": "11",
           "streak": [],
           "name": "A.E. BADALONÈS VERMELL - PINTURAS CORBACHO",
           "isUs": true
@@ -3999,13 +3897,13 @@
         {
           "teamId": "93309",
           "rank": "4",
-          "played": "7",
+          "played": "8",
           "won": "2",
-          "lost": "5",
+          "lost": "6",
           "notPresented": "0",
-          "pointsFor": "168",
-          "pointsAgainst": "369",
-          "leaguePoints": "9",
+          "pointsFor": "208",
+          "pointsAgainst": "421",
+          "leaguePoints": "10",
           "streak": [],
           "name": "BASQUET NEUS A",
           "isUs": false
@@ -4013,19 +3911,19 @@
         {
           "teamId": "89458",
           "rank": "5",
-          "played": "7",
-          "won": "0",
+          "played": "8",
+          "won": "1",
           "lost": "7",
           "notPresented": "0",
-          "pointsFor": "123",
-          "pointsAgainst": "389",
-          "leaguePoints": "7",
+          "pointsFor": "175",
+          "pointsAgainst": "429",
+          "leaguePoints": "9",
           "streak": [],
           "name": "UB SANT ADRIA BLAU",
           "isUs": false
         }
       ],
-      "standingsUpdatedAt": "2026-12-14T01:27:13.764062+01:00",
+      "standingsUpdatedAt": "2026-12-19T15:51:59.522962+01:00",
       "matchId": "35469",
       "date": "19/12/2026",
       "time": "09:00",
@@ -4037,36 +3935,36 @@
       "ownStanding": {
         "teamId": "88838",
         "rank": "3",
-        "played": "7",
+        "played": "8",
         "won": "3",
-        "lost": "4",
+        "lost": "5",
         "notPresented": "0",
-        "pointsFor": "279",
-        "pointsAgainst": "354",
-        "leaguePoints": "10",
+        "pointsFor": "312",
+        "pointsAgainst": "414",
+        "leaguePoints": "11",
         "streak": []
       },
       "opponentStanding": {
         "teamId": "91072",
         "rank": "1",
-        "played": "7",
-        "won": "7",
+        "played": "8",
+        "won": "8",
         "lost": "0",
         "notPresented": "0",
-        "pointsFor": "456",
-        "pointsAgainst": "173",
-        "leaguePoints": "14",
+        "pointsFor": "516",
+        "pointsAgainst": "206",
+        "leaguePoints": "16",
         "streak": []
       },
       "opponentSeason": {
         "season": "2026-2027",
         "category": "C.T. PRE-MINI MASCULÍ",
         "venueName": "COL·LEGI LA SALLE BONANOVA",
-        "gamesPlayed": 7,
-        "wins": 7,
+        "gamesPlayed": 8,
+        "wins": 8,
         "losses": 0,
-        "avgPointsFor": 92.3,
-        "avgPointsAgainst": 24.7,
+        "avgPointsFor": 88.3,
+        "avgPointsAgainst": 25.8,
         "topScorers": [],
         "roster": []
       }
@@ -4088,7 +3986,7 @@
             "win",
             "win",
             "win",
-            "win"
+            "loss"
           ],
           "name": "AE MINGUELLA B - PURE CUISINE",
           "isUs": false
@@ -4106,9 +4004,9 @@
           "streak": [
             "win",
             "win",
-            "win",
             "loss",
-            "win"
+            "win",
+            "loss"
           ],
           "name": "EL RACÓ DE LA BODEGA - AECAM",
           "isUs": false
@@ -4124,11 +4022,11 @@
           "pointsAgainst": "390",
           "leaguePoints": "16",
           "streak": [
-            "win",
             "loss",
             "win",
             "win",
-            "win"
+            "win",
+            "loss"
           ],
           "name": "CB CABRERA",
           "isUs": false
@@ -4146,9 +4044,9 @@
           "streak": [
             "win",
             "win",
-            "win",
             "loss",
-            "win"
+            "win",
+            "loss"
           ],
           "name": "INMOCAT UER PINEDA",
           "isUs": false
@@ -4185,9 +4083,9 @@
           "leaguePoints": "13",
           "streak": [
             "win",
-            "win",
             "loss",
             "win",
+            "loss",
             "loss"
           ],
           "name": "C.B. PREMIÀ DE DALT - SF",
@@ -4206,8 +4104,8 @@
           "streak": [
             "loss",
             "loss",
-            "loss",
             "win",
+            "loss",
             "loss"
           ],
           "name": "CB VILANOVA DEL VALLÈS NEGRE-SERTRANS",
@@ -4224,11 +4122,11 @@
           "pointsAgainst": "472",
           "leaguePoints": "12",
           "streak": [
-            "loss",
             "win",
             "loss",
             "loss",
-            "win"
+            "win",
+            "loss"
           ],
           "name": "EL CIRCOL B",
           "isUs": false
@@ -4244,8 +4142,8 @@
           "pointsAgainst": "548",
           "leaguePoints": "12",
           "streak": [
-            "loss",
             "win",
+            "loss",
             "loss",
             "loss",
             "loss"
@@ -4264,10 +4162,10 @@
           "pointsAgainst": "494",
           "leaguePoints": "12",
           "streak": [
-            "loss",
             "win",
             "loss",
             "win",
+            "loss",
             "loss"
           ],
           "name": "A.E. BADALONÈS - PINTURAS CORBACHO",
@@ -4284,11 +4182,11 @@
           "pointsAgainst": "323",
           "leaguePoints": "11",
           "streak": [
-            "win",
             "loss",
             "loss",
             "win",
-            "win"
+            "win",
+            "loss"
           ],
           "name": "CB VILA DE MONTORNÈS",
           "isUs": false
@@ -4306,8 +4204,8 @@
           "streak": [
             "loss",
             "loss",
-            "loss",
             "win",
+            "loss",
             "loss"
           ],
           "name": "SALESIANS BADALONA",
@@ -4334,7 +4232,7 @@
           "isUs": false
         }
       ],
-      "standingsUpdatedAt": "2026-12-14T01:27:24.312805+01:00",
+      "standingsUpdatedAt": "2026-12-19T15:52:10.650587+01:00",
       "matchId": "14930",
       "date": "20/12/2026",
       "time": "17:45",
@@ -4354,10 +4252,10 @@
         "pointsAgainst": "494",
         "leaguePoints": "12",
         "streak": [
-          "loss",
           "win",
           "loss",
           "win",
+          "loss",
           "loss"
         ]
       },
@@ -4376,26 +4274,9 @@
           "win",
           "win",
           "win",
-          "win"
+          "loss"
         ]
       },
-      "opponentTopScorers": [
-        {
-          "name": "ELISABETH BELTRAN ESPADA",
-          "dorsal": "6",
-          "points": 13
-        },
-        {
-          "name": "MARIA SIERRA RODRIGUEZ MOLTALBAN",
-          "dorsal": "8",
-          "points": 10
-        },
-        {
-          "name": "NOA MAYORAL BONILLA",
-          "dorsal": "15",
-          "points": 10
-        }
-      ],
       "opponentSeason": {
         "season": "2026-2027",
         "category": "2A. TERRITORIAL SÈNIOR FEMENÍ",
@@ -4696,7 +4577,7 @@
             "win",
             "win",
             "win",
-            "win"
+            "loss"
           ],
           "name": "CLUB BÀSQUET ARGENTONA",
           "isUs": false
@@ -4712,11 +4593,11 @@
           "pointsAgainst": "307",
           "leaguePoints": "18",
           "streak": [
-            "win",
             "loss",
             "win",
             "win",
-            "win"
+            "win",
+            "loss"
           ],
           "name": "AE MINGUELLA - PURE CUISINE",
           "isUs": false
@@ -4734,9 +4615,9 @@
           "streak": [
             "win",
             "win",
-            "win",
             "loss",
-            "win"
+            "win",
+            "loss"
           ],
           "name": "BASQUET NEUS",
           "isUs": false
@@ -4752,10 +4633,10 @@
           "pointsAgainst": "377",
           "leaguePoints": "17",
           "streak": [
+            "win",
+            "win",
+            "win",
             "loss",
-            "win",
-            "win",
-            "win",
             "loss"
           ],
           "name": "CAMPING BIANYA ROSER",
@@ -4772,7 +4653,7 @@
           "pointsAgainst": "447",
           "leaguePoints": "14",
           "streak": [
-            "win",
+            "loss",
             "loss",
             "loss",
             "loss",
@@ -4792,10 +4673,10 @@
           "pointsAgainst": "474",
           "leaguePoints": "14",
           "streak": [
-            "win",
             "loss",
             "loss",
             "win",
+            "loss",
             "loss"
           ],
           "name": "JESUÏTES CASP",
@@ -4813,9 +4694,9 @@
           "leaguePoints": "13",
           "streak": [
             "loss",
+            "win",
+            "win",
             "loss",
-            "win",
-            "win",
             "loss"
           ],
           "name": "RIO LOGISTIC CD LLIÇÀ D'AMUNT",
@@ -4832,11 +4713,11 @@
           "pointsAgainst": "446",
           "leaguePoints": "13",
           "streak": [
-            "loss",
             "win",
             "win",
             "loss",
-            "win"
+            "win",
+            "loss"
           ],
           "name": "UE BARBERA",
           "isUs": false
@@ -4855,8 +4736,8 @@
             "loss",
             "loss",
             "loss",
-            "loss",
-            "win"
+            "win",
+            "loss"
           ],
           "name": "CB CARDEDEU TECNIDA - BLANC",
           "isUs": false
@@ -4873,9 +4754,9 @@
           "leaguePoints": "12",
           "streak": [
             "win",
-            "win",
             "loss",
             "win",
+            "loss",
             "loss"
           ],
           "name": "CE LA MARINA",
@@ -4895,8 +4776,8 @@
             "loss",
             "loss",
             "loss",
-            "loss",
-            "win"
+            "win",
+            "loss"
           ],
           "name": "A.E. BADALONÈS - PINTURAS CORBACHO",
           "isUs": true
@@ -4922,7 +4803,7 @@
           "isUs": false
         }
       ],
-      "standingsUpdatedAt": "2026-12-14T01:27:42.114287+01:00",
+      "standingsUpdatedAt": "2026-12-19T15:52:21.646307+01:00",
       "matchId": "19669",
       "date": "20/12/2026",
       "time": "19:30",
@@ -4945,8 +4826,8 @@
           "loss",
           "loss",
           "loss",
-          "loss",
-          "win"
+          "win",
+          "loss"
         ]
       },
       "opponentStanding": {
@@ -4963,27 +4844,10 @@
           "loss",
           "loss",
           "loss",
-          "loss",
-          "win"
+          "win",
+          "loss"
         ]
       },
-      "opponentTopScorers": [
-        {
-          "name": "BERTA SANCHO JIMENEZ",
-          "dorsal": "11",
-          "points": 23
-        },
-        {
-          "name": "EMMA SANCHO JIMÉNEZ",
-          "dorsal": "5",
-          "points": 6
-        },
-        {
-          "name": "NATALIA VILLAR BENITEZ",
-          "dorsal": "7",
-          "points": 5
-        }
-      ],
       "opponentSeason": {
         "season": "2026-2027",
         "category": "C.C. SOTS-25 FEMENÍ",
@@ -5216,13 +5080,13 @@
         {
           "teamId": "93959",
           "rank": "1",
-          "played": "9",
-          "won": "9",
+          "played": "10",
+          "won": "10",
           "lost": "0",
           "notPresented": "0",
-          "pointsFor": "603",
-          "pointsAgainst": "205",
-          "leaguePoints": "18",
+          "pointsFor": "645",
+          "pointsAgainst": "233",
+          "leaguePoints": "20",
           "streak": [],
           "name": "ARESA SHIPYARD ARENYS BÀSQUET",
           "isUs": false
@@ -5230,13 +5094,13 @@
         {
           "teamId": "93254",
           "rank": "2",
-          "played": "9",
+          "played": "10",
           "won": "7",
-          "lost": "2",
+          "lost": "3",
           "notPresented": "0",
-          "pointsFor": "465",
-          "pointsAgainst": "387",
-          "leaguePoints": "16",
+          "pointsFor": "493",
+          "pointsAgainst": "429",
+          "leaguePoints": "17",
           "streak": [],
           "name": "NOMÉS PUNTES - AECAM",
           "isUs": false
@@ -5256,8 +5120,22 @@
           "isUs": false
         },
         {
-          "teamId": "93993",
+          "teamId": "88831",
           "rank": "4",
+          "played": "10",
+          "won": "3",
+          "lost": "7",
+          "notPresented": "0",
+          "pointsFor": "420",
+          "pointsAgainst": "543",
+          "leaguePoints": "13",
+          "streak": [],
+          "name": "A.E. BADALONÈS - PINTURAS CORBACHO",
+          "isUs": true
+        },
+        {
+          "teamId": "93993",
+          "rank": "5",
           "played": "9",
           "won": "3",
           "lost": "6",
@@ -5270,35 +5148,21 @@
           "isUs": false
         },
         {
-          "teamId": "88831",
-          "rank": "5",
-          "played": "9",
-          "won": "2",
-          "lost": "7",
-          "notPresented": "0",
-          "pointsFor": "369",
-          "pointsAgainst": "513",
-          "leaguePoints": "11",
-          "streak": [],
-          "name": "A.E. BADALONÈS - PINTURAS CORBACHO",
-          "isUs": true
-        },
-        {
           "teamId": "90910",
           "rank": "6",
-          "played": "9",
+          "played": "10",
           "won": "0",
-          "lost": "9",
+          "lost": "10",
           "notPresented": "0",
-          "pointsFor": "294",
-          "pointsAgainst": "505",
-          "leaguePoints": "9",
+          "pointsFor": "324",
+          "pointsAgainst": "556",
+          "leaguePoints": "10",
           "streak": [],
           "name": "UB MIR B",
           "isUs": false
         }
       ],
-      "standingsUpdatedAt": "2026-12-14T01:27:59.816646+01:00",
+      "standingsUpdatedAt": "2026-12-19T15:52:32.520648+01:00",
       "matchId": "27376",
       "date": "19/12/2026",
       "time": "12:00",
@@ -5309,37 +5173,37 @@
       "venueAddress": "CTRA. DE POMAR, S/N",
       "ownStanding": {
         "teamId": "88831",
-        "rank": "5",
-        "played": "9",
-        "won": "2",
+        "rank": "4",
+        "played": "10",
+        "won": "3",
         "lost": "7",
         "notPresented": "0",
-        "pointsFor": "369",
-        "pointsAgainst": "513",
-        "leaguePoints": "11",
+        "pointsFor": "420",
+        "pointsAgainst": "543",
+        "leaguePoints": "13",
         "streak": []
       },
       "opponentStanding": {
         "teamId": "90910",
         "rank": "6",
-        "played": "9",
+        "played": "10",
         "won": "0",
-        "lost": "9",
+        "lost": "10",
         "notPresented": "0",
-        "pointsFor": "294",
-        "pointsAgainst": "505",
-        "leaguePoints": "9",
+        "pointsFor": "324",
+        "pointsAgainst": "556",
+        "leaguePoints": "10",
         "streak": []
       },
       "opponentSeason": {
         "season": "2026-2027",
         "category": "C.T. PRE-INFANTIL FEMENÍ",
         "venueName": "POLIESPORTIU MPAL. MONTCADA",
-        "gamesPlayed": 9,
+        "gamesPlayed": 10,
         "wins": 0,
-        "losses": 9,
-        "avgPointsFor": 32.7,
-        "avgPointsAgainst": 58.0,
+        "losses": 10,
+        "avgPointsFor": 32.4,
+        "avgPointsAgainst": 57.3,
         "topScorers": [],
         "roster": []
       }
@@ -5349,13 +5213,13 @@
         {
           "teamId": "93718",
           "rank": "1",
-          "played": "9",
-          "won": "9",
+          "played": "10",
+          "won": "10",
           "lost": "0",
           "notPresented": "0",
-          "pointsFor": "656",
-          "pointsAgainst": "326",
-          "leaguePoints": "18",
+          "pointsFor": "742",
+          "pointsAgainst": "362",
+          "leaguePoints": "20",
           "streak": [],
           "name": "BÀSQUET PALCAM",
           "isUs": false
@@ -5363,13 +5227,13 @@
         {
           "teamId": "92179",
           "rank": "2",
-          "played": "9",
-          "won": "6",
+          "played": "10",
+          "won": "7",
           "lost": "3",
           "notPresented": "0",
-          "pointsFor": "496",
-          "pointsAgainst": "441",
-          "leaguePoints": "15",
+          "pointsFor": "562",
+          "pointsAgainst": "493",
+          "leaguePoints": "17",
           "streak": [],
           "name": "CLUB BÀSQUET COLL",
           "isUs": false
@@ -5377,13 +5241,13 @@
         {
           "teamId": "93815",
           "rank": "3",
-          "played": "9",
+          "played": "10",
           "won": "5",
-          "lost": "4",
+          "lost": "5",
           "notPresented": "0",
-          "pointsFor": "495",
-          "pointsAgainst": "500",
-          "leaguePoints": "14",
+          "pointsFor": "531",
+          "pointsAgainst": "586",
+          "leaguePoints": "15",
           "streak": [],
           "name": "GREENPOWERMONITOR CB LA SALLE HORTA",
           "isUs": false
@@ -5391,13 +5255,13 @@
         {
           "teamId": "88837",
           "rank": "4",
-          "played": "9",
+          "played": "10",
           "won": "4",
-          "lost": "5",
+          "lost": "6",
           "notPresented": "0",
-          "pointsFor": "490",
-          "pointsAgainst": "553",
-          "leaguePoints": "13",
+          "pointsFor": "538",
+          "pointsAgainst": "613",
+          "leaguePoints": "14",
           "streak": [],
           "name": "A.E. BADALONÈS NEGRE - PINTURAS CORBACHO",
           "isUs": true
@@ -5405,13 +5269,13 @@
         {
           "teamId": "91714",
           "rank": "5",
-          "played": "9",
-          "won": "2",
+          "played": "10",
+          "won": "3",
           "lost": "7",
           "notPresented": "0",
-          "pointsFor": "491",
-          "pointsAgainst": "559",
-          "leaguePoints": "11",
+          "pointsFor": "551",
+          "pointsAgainst": "607",
+          "leaguePoints": "13",
           "streak": [],
           "name": "C.E.LAIETÀ - ASCENSORES ENINTER -",
           "isUs": false
@@ -5419,19 +5283,19 @@
         {
           "teamId": "89303",
           "rank": "6",
-          "played": "9",
+          "played": "10",
           "won": "1",
-          "lost": "8",
+          "lost": "9",
           "notPresented": "0",
-          "pointsFor": "414",
-          "pointsAgainst": "663",
-          "leaguePoints": "10",
+          "pointsFor": "466",
+          "pointsAgainst": "729",
+          "leaguePoints": "11",
           "streak": [],
           "name": "U.E. GAUDI-FORUS SARDENYA",
           "isUs": false
         }
       ],
-      "standingsUpdatedAt": "2026-12-14T01:28:09.755432+01:00",
+      "standingsUpdatedAt": "2026-12-19T15:52:42.624374+01:00",
       "matchId": "28226",
       "date": "19/12/2026",
       "time": "10:30",
@@ -5443,36 +5307,36 @@
       "ownStanding": {
         "teamId": "88837",
         "rank": "4",
-        "played": "9",
+        "played": "10",
         "won": "4",
-        "lost": "5",
+        "lost": "6",
         "notPresented": "0",
-        "pointsFor": "490",
-        "pointsAgainst": "553",
-        "leaguePoints": "13",
+        "pointsFor": "538",
+        "pointsAgainst": "613",
+        "leaguePoints": "14",
         "streak": []
       },
       "opponentStanding": {
         "teamId": "91714",
         "rank": "5",
-        "played": "9",
-        "won": "2",
+        "played": "10",
+        "won": "3",
         "lost": "7",
         "notPresented": "0",
-        "pointsFor": "491",
-        "pointsAgainst": "559",
-        "leaguePoints": "11",
+        "pointsFor": "551",
+        "pointsAgainst": "607",
+        "leaguePoints": "13",
         "streak": []
       },
       "opponentSeason": {
         "season": "2026-2027",
         "category": "C.T. MINI FEMENÍ",
         "venueName": "C.E. LAIETA",
-        "gamesPlayed": 9,
-        "wins": 2,
+        "gamesPlayed": 10,
+        "wins": 3,
         "losses": 7,
-        "avgPointsFor": 54.6,
-        "avgPointsAgainst": 62.6,
+        "avgPointsFor": 55.1,
+        "avgPointsAgainst": 61.1,
         "topScorers": [],
         "roster": []
       }
@@ -5496,13 +5360,13 @@
         {
           "teamId": "89503",
           "rank": "2",
-          "played": "7",
-          "won": "5",
+          "played": "8",
+          "won": "6",
           "lost": "2",
           "notPresented": "0",
-          "pointsFor": "397",
-          "pointsAgainst": "347",
-          "leaguePoints": "12",
+          "pointsFor": "436",
+          "pointsAgainst": "382",
+          "leaguePoints": "14",
           "streak": [],
           "name": "AE MINGUELLA B - PURE CUISINE",
           "isUs": false
@@ -5510,13 +5374,13 @@
         {
           "teamId": "91735",
           "rank": "3",
-          "played": "7",
-          "won": "3",
+          "played": "8",
+          "won": "4",
           "lost": "4",
           "notPresented": "0",
-          "pointsFor": "383",
-          "pointsAgainst": "429",
-          "leaguePoints": "10",
+          "pointsFor": "427",
+          "pointsAgainst": "457",
+          "leaguePoints": "12",
           "streak": [],
           "name": "C.B.VILASSAR DE MAR 1984 VERD",
           "isUs": false
@@ -5524,13 +5388,13 @@
         {
           "teamId": "90884",
           "rank": "4",
-          "played": "7",
+          "played": "8",
           "won": "2",
-          "lost": "5",
+          "lost": "6",
           "notPresented": "0",
-          "pointsFor": "333",
-          "pointsAgainst": "424",
-          "leaguePoints": "9",
+          "pointsFor": "361",
+          "pointsAgainst": "468",
+          "leaguePoints": "10",
           "streak": [],
           "name": "CB VILASSAR DE DALT",
           "isUs": false
@@ -5538,63 +5402,19 @@
         {
           "teamId": "88836",
           "rank": "5",
-          "played": "7",
+          "played": "8",
           "won": "0",
-          "lost": "7",
+          "lost": "8",
           "notPresented": "0",
-          "pointsFor": "362",
-          "pointsAgainst": "481",
-          "leaguePoints": "7",
+          "pointsFor": "397",
+          "pointsAgainst": "520",
+          "leaguePoints": "8",
           "streak": [],
           "name": "A.E. BADALONÈS VERMELL - PINTURAS CORBACHO",
           "isUs": true
         }
       ],
-      "standingsUpdatedAt": "2026-12-14T01:28:20.349765+01:00",
-      "matchId": "28296",
-      "date": "19/12/2026",
-      "time": "09:00",
-      "opponent": "AE MINGUELLA B - PURE CUISINE",
-      "isHome": true,
-      "category": "C.T. MINI FEMENÍ 1R. ANY",
-      "venueName": "PAVELLO POMAR",
-      "venueAddress": "CTRA. DE POMAR, S/N",
-      "ownStanding": {
-        "teamId": "88836",
-        "rank": "5",
-        "played": "7",
-        "won": "0",
-        "lost": "7",
-        "notPresented": "0",
-        "pointsFor": "362",
-        "pointsAgainst": "481",
-        "leaguePoints": "7",
-        "streak": []
-      },
-      "opponentStanding": {
-        "teamId": "89503",
-        "rank": "2",
-        "played": "7",
-        "won": "5",
-        "lost": "2",
-        "notPresented": "0",
-        "pointsFor": "397",
-        "pointsAgainst": "347",
-        "leaguePoints": "12",
-        "streak": []
-      },
-      "opponentSeason": {
-        "season": "2026-2027",
-        "category": "C.T. MINI FEMENÍ 1R. ANY",
-        "venueName": "POLIESPORTIU CASAGEMAS - ALBERT ESTEVE",
-        "gamesPlayed": 7,
-        "wins": 5,
-        "losses": 2,
-        "avgPointsFor": 56.7,
-        "avgPointsAgainst": 49.6,
-        "topScorers": [],
-        "roster": []
-      }
+      "standingsUpdatedAt": "2026-12-19T15:52:53.206603+01:00"
     }
   }
 }

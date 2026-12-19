@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T01:30:56.933139+01:00",
+  "updatedAt": "2026-12-19T15:56:10.149018+01:00",
   "teams": {
     "senior-a-masc": [
       "/stats/10855.json",
@@ -77,7 +77,8 @@
       "/stats/34708.json",
       "/stats/34709.json",
       "/stats/34714.json",
-      "/stats/34716.json"
+      "/stats/34716.json",
+      "/stats/34719.json"
     ],
     "preinfantil-fem": [
       "/stats/27349.json",
@@ -88,7 +89,8 @@
       "/stats/27364.json",
       "/stats/27368.json",
       "/stats/27369.json",
-      "/stats/27374.json"
+      "/stats/27374.json",
+      "/stats/27376.json"
     ],
     "mini-negre-fem": [
       "/stats/28199.json",
@@ -99,7 +101,8 @@
       "/stats/28214.json",
       "/stats/28218.json",
       "/stats/28219.json",
-      "/stats/28224.json"
+      "/stats/28224.json",
+      "/stats/28226.json"
     ],
     "mini-vermell-fem": [
       "/stats/28279.json",
@@ -108,7 +111,8 @@
       "/stats/28286.json",
       "/stats/28289.json",
       "/stats/28291.json",
-      "/stats/28292.json"
+      "/stats/28292.json",
+      "/stats/28296.json"
     ],
     "cadet-masc": [
       "/stats/30539.json",
@@ -176,7 +180,8 @@
       "/stats/35453.json",
       "/stats/35463.json",
       "/stats/35466.json",
-      "/stats/35468.json"
+      "/stats/35468.json",
+      "/stats/35469.json"
     ]
   }
 }
