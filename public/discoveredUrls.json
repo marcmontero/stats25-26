@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T15:56:10.149018+01:00",
+  "updatedAt": "2026-12-19T20:05:07.359916+01:00",
   "teams": {
     "senior-a-masc": [
       "/stats/10855.json",
@@ -32,7 +32,8 @@
       "/stats/10574.json",
       "/stats/10586.json",
       "/stats/10593.json",
-      "/stats/10599.json"
+      "/stats/10599.json",
+      "/stats/10550.json"
     ],
     "senior-c-masc": [
       "/stats/10184.json",
@@ -66,7 +67,8 @@
       "/stats/31544.json",
       "/stats/31545.json",
       "/stats/31550.json",
-      "/stats/31552.json"
+      "/stats/31552.json",
+      "/stats/31555.json"
     ],
     "premini-negre-masc": [
       "/stats/34693.json",
@@ -151,7 +153,8 @@
       "/stats/19387.json",
       "/stats/19392.json",
       "/stats/19398.json",
-      "/stats/19408.json"
+      "/stats/19408.json",
+      "/stats/19354.json"
     ],
     "junior-masc": [
       "/stats/29225.json",
