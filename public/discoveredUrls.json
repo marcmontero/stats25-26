@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T20:05:07.359916+01:00",
+  "updatedAt": "2026-12-20T16:09:53.524613+01:00",
   "teams": {
     "senior-a-masc": [
       "/stats/10855.json",
@@ -10,7 +10,8 @@
       "/stats/3868.json",
       "/stats/3875.json",
       "/stats/3882.json",
-      "/stats/3890.json"
+      "/stats/3890.json",
+      "/stats/3897.json"
     ],
     "senior-b-masc": [
       "/stats/8546.json",
@@ -174,7 +175,8 @@
       "/stats/32327.json",
       "/stats/32329.json",
       "/stats/32330.json",
-      "/stats/32334.json"
+      "/stats/32334.json",
+      "/stats/32337.json"
     ],
     "premini-vermell-masc": [
       "/stats/35456.json",
