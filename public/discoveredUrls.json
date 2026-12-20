@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T16:09:53.524613+01:00",
+  "updatedAt": "2026-12-20T20:49:06.746161+01:00",
   "teams": {
     "senior-a-masc": [
       "/stats/10855.json",
@@ -23,7 +23,8 @@
       "/stats/8585.json",
       "/stats/8592.json",
       "/stats/8599.json",
-      "/stats/8607.json"
+      "/stats/8607.json",
+      "/stats/8613.json"
     ],
     "u25-masc": [
       "/stats/10547.json",
@@ -46,7 +47,8 @@
       "/stats/10223.json",
       "/stats/10230.json",
       "/stats/10237.json",
-      "/stats/10245.json"
+      "/stats/10245.json",
+      "/stats/10251.json"
     ],
     "senior-fem": [
       "/stats/14863.json",
@@ -155,7 +157,8 @@
       "/stats/19392.json",
       "/stats/19398.json",
       "/stats/19408.json",
-      "/stats/19354.json"
+      "/stats/19354.json",
+      "/stats/19415.json"
     ],
     "junior-masc": [
       "/stats/29225.json",
@@ -166,7 +169,8 @@
       "/stats/29239.json",
       "/stats/29240.json",
       "/stats/29245.json",
-      "/stats/29247.json"
+      "/stats/29247.json",
+      "/stats/29250.json"
     ],
     "preinfantil-masc": [
       "/stats/32320.json",

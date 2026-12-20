@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T16:09:52.785112+01:00",
+  "updatedAt": "2026-12-20T20:49:05.755065+01:00",
   "teams": {
     "senior-a-masc": {
       "standings": [
@@ -24,8 +24,28 @@
           "isUs": true
         },
         {
-          "teamId": "90963",
+          "teamId": "88795",
           "rank": "2",
+          "played": "10",
+          "won": "9",
+          "lost": "1",
+          "notPresented": "0",
+          "pointsFor": "753",
+          "pointsAgainst": "605",
+          "leaguePoints": "19",
+          "streak": [
+            "win",
+            "win",
+            "win",
+            "win",
+            "win"
+          ],
+          "name": "BÀSQUET PB9 'A'",
+          "isUs": false
+        },
+        {
+          "teamId": "90963",
+          "rank": "3",
           "played": "9",
           "won": "9",
           "lost": "0",
@@ -44,35 +64,15 @@
           "isUs": false
         },
         {
-          "teamId": "88795",
-          "rank": "3",
-          "played": "9",
-          "won": "8",
-          "lost": "1",
-          "notPresented": "0",
-          "pointsFor": "679",
-          "pointsAgainst": "545",
-          "leaguePoints": "17",
-          "streak": [
-            "win",
-            "win",
-            "win",
-            "win",
-            "loss"
-          ],
-          "name": "BÀSQUET PB9 'A'",
-          "isUs": false
-        },
-        {
           "teamId": "89495",
           "rank": "4",
-          "played": "10",
+          "played": "11",
           "won": "7",
-          "lost": "3",
+          "lost": "4",
           "notPresented": "0",
-          "pointsFor": "663",
-          "pointsAgainst": "626",
-          "leaguePoints": "17",
+          "pointsFor": "723",
+          "pointsAgainst": "700",
+          "leaguePoints": "18",
           "streak": [
             "win",
             "loss",
@@ -124,8 +124,28 @@
           "isUs": false
         },
         {
-          "teamId": "92423",
+          "teamId": "89198",
           "rank": "7",
+          "played": "11",
+          "won": "5",
+          "lost": "6",
+          "notPresented": "0",
+          "pointsFor": "724",
+          "pointsAgainst": "799",
+          "leaguePoints": "16",
+          "streak": [
+            "loss",
+            "win",
+            "loss",
+            "win",
+            "win"
+          ],
+          "name": "KENWOOD JOVENTUT LES CORTS",
+          "isUs": false
+        },
+        {
+          "teamId": "92423",
+          "rank": "8",
           "played": "10",
           "won": "5",
           "lost": "5",
@@ -145,7 +165,7 @@
         },
         {
           "teamId": "89066",
-          "rank": "8",
+          "rank": "9",
           "played": "11",
           "won": "4",
           "lost": "7",
@@ -161,26 +181,6 @@
             "loss"
           ],
           "name": "C.B. CIC A",
-          "isUs": false
-        },
-        {
-          "teamId": "89198",
-          "rank": "9",
-          "played": "10",
-          "won": "4",
-          "lost": "6",
-          "notPresented": "0",
-          "pointsFor": "664",
-          "pointsAgainst": "742",
-          "leaguePoints": "14",
-          "streak": [
-            "loss",
-            "win",
-            "loss",
-            "win",
-            "loss"
-          ],
-          "name": "KENWOOD JOVENTUT LES CORTS",
           "isUs": false
         },
         {
@@ -226,13 +226,13 @@
         {
           "teamId": "89284",
           "rank": "12",
-          "played": "9",
+          "played": "10",
           "won": "3",
-          "lost": "6",
+          "lost": "7",
           "notPresented": "0",
-          "pointsFor": "556",
-          "pointsAgainst": "617",
-          "leaguePoints": "12",
+          "pointsFor": "613",
+          "pointsAgainst": "677",
+          "leaguePoints": "13",
           "streak": [
             "win",
             "loss",
@@ -284,7 +284,7 @@
           "isUs": false
         }
       ],
-      "standingsUpdatedAt": "2026-12-20T16:02:17.734527+01:00",
+      "standingsUpdatedAt": "2026-12-20T20:27:49.418951+01:00",
       "matchId": "3897",
       "date": "20/12/2026",
       "time": "12:30",
@@ -632,8 +632,28 @@
     "senior-b-masc": {
       "standings": [
         {
-          "teamId": "90421",
+          "teamId": "88834",
           "rank": "1",
+          "played": "11",
+          "won": "10",
+          "lost": "1",
+          "notPresented": "0",
+          "pointsFor": "800",
+          "pointsAgainst": "670",
+          "leaguePoints": "21",
+          "streak": [
+            "win",
+            "win",
+            "win",
+            "win",
+            "win"
+          ],
+          "name": "A.E. BADALONÈS - PINTURAS CORBACHO",
+          "isUs": true
+        },
+        {
+          "teamId": "90421",
+          "rank": "2",
           "played": "11",
           "won": "9",
           "lost": "2",
@@ -653,7 +673,7 @@
         },
         {
           "teamId": "90544",
-          "rank": "2",
+          "rank": "3",
           "played": "11",
           "won": "8",
           "lost": "3",
@@ -670,26 +690,6 @@
           ],
           "name": "BASQUET LLOR",
           "isUs": false
-        },
-        {
-          "teamId": "88834",
-          "rank": "3",
-          "played": "10",
-          "won": "9",
-          "lost": "1",
-          "notPresented": "0",
-          "pointsFor": "724",
-          "pointsAgainst": "600",
-          "leaguePoints": "19",
-          "streak": [
-            "win",
-            "win",
-            "win",
-            "win",
-            "loss"
-          ],
-          "name": "A.E. BADALONÈS - PINTURAS CORBACHO",
-          "isUs": true
         },
         {
           "teamId": "89028",
@@ -812,8 +812,28 @@
           "isUs": false
         },
         {
-          "teamId": "89404",
+          "teamId": "89468",
           "rank": "10",
+          "played": "11",
+          "won": "4",
+          "lost": "7",
+          "notPresented": "0",
+          "pointsFor": "778",
+          "pointsAgainst": "789",
+          "leaguePoints": "15",
+          "streak": [
+            "win",
+            "win",
+            "loss",
+            "win",
+            "loss"
+          ],
+          "name": "BF CORNELLÀ - GPC",
+          "isUs": false
+        },
+        {
+          "teamId": "89404",
+          "rank": "11",
           "played": "11",
           "won": "4",
           "lost": "7",
@@ -829,26 +849,6 @@
             "win"
           ],
           "name": "CENTRE CATÒLIC L'H B",
-          "isUs": false
-        },
-        {
-          "teamId": "89468",
-          "rank": "11",
-          "played": "10",
-          "won": "4",
-          "lost": "6",
-          "notPresented": "0",
-          "pointsFor": "708",
-          "pointsAgainst": "713",
-          "leaguePoints": "14",
-          "streak": [
-            "win",
-            "win",
-            "loss",
-            "win",
-            "loss"
-          ],
-          "name": "BF CORNELLÀ - GPC",
           "isUs": false
         },
         {
@@ -912,7 +912,7 @@
           "isUs": false
         }
       ],
-      "standingsUpdatedAt": "2026-12-20T16:02:44.664909+01:00",
+      "standingsUpdatedAt": "2026-12-20T20:28:13.023970+01:00",
       "matchId": "8613",
       "date": "20/12/2026",
       "time": "16:00",
@@ -923,32 +923,32 @@
       "venueAddress": "AUSIAS MARCH, 61-77",
       "ownStanding": {
         "teamId": "88834",
-        "rank": "3",
-        "played": "10",
-        "won": "9",
+        "rank": "1",
+        "played": "11",
+        "won": "10",
         "lost": "1",
         "notPresented": "0",
-        "pointsFor": "724",
-        "pointsAgainst": "600",
-        "leaguePoints": "19",
+        "pointsFor": "800",
+        "pointsAgainst": "670",
+        "leaguePoints": "21",
         "streak": [
           "win",
           "win",
           "win",
           "win",
-          "loss"
+          "win"
         ]
       },
       "opponentStanding": {
         "teamId": "89468",
-        "rank": "11",
-        "played": "10",
+        "rank": "10",
+        "played": "11",
         "won": "4",
-        "lost": "6",
+        "lost": "7",
         "notPresented": "0",
-        "pointsFor": "708",
-        "pointsAgainst": "713",
-        "leaguePoints": "14",
+        "pointsFor": "778",
+        "pointsAgainst": "789",
+        "leaguePoints": "15",
         "streak": [
           "win",
           "win",
@@ -957,131 +957,148 @@
           "loss"
         ]
       },
+      "opponentTopScorers": [
+        {
+          "name": "ALEIX JIMENEZ DAGA",
+          "dorsal": "24",
+          "points": 15
+        },
+        {
+          "name": "JOAN CARLES GOMEZ SORIANO",
+          "dorsal": "5",
+          "points": 12
+        },
+        {
+          "name": "JOEL RODRÍGUEZ FERNÁNDEZ",
+          "dorsal": "23",
+          "points": 12
+        }
+      ],
       "opponentSeason": {
         "season": "2026-2027",
         "category": "1A. TERRITORIAL SÈNIOR MASCULÍ",
         "venueName": "PAVELLO CAN CARBONELL",
-        "gamesPlayed": 10,
+        "gamesPlayed": 11,
         "wins": 4,
-        "losses": 6,
-        "avgPointsFor": 70.8,
-        "avgPointsAgainst": 71.3,
+        "losses": 7,
+        "avgPointsFor": 70.7,
+        "avgPointsAgainst": 71.7,
         "topScorers": [
           {
             "name": "ALEIX JIMENEZ DAGA",
             "dorsal": "5",
-            "gamesPlayed": 9,
-            "avgPoints": 13.3
+            "gamesPlayed": 10,
+            "avgPoints": 13.5
           },
           {
             "name": "JOAN CARLES GOMEZ SORIANO",
             "dorsal": "5",
-            "gamesPlayed": 5,
-            "avgPoints": 12.4
+            "gamesPlayed": 6,
+            "avgPoints": 12.3
           },
           {
             "name": "JOAN CRUZ GIL",
             "dorsal": "22",
-            "gamesPlayed": 10,
-            "avgPoints": 11.8
+            "gamesPlayed": 11,
+            "avgPoints": 11.2
           },
           {
             "name": "GERSON DAVID RODAS RUIZ",
             "dorsal": "21",
-            "gamesPlayed": 10,
-            "avgPoints": 10.7
+            "gamesPlayed": 11,
+            "avgPoints": 10.5
           },
           {
-            "name": "ORIOL MÁRQUEZ MARTÍN",
-            "dorsal": "2",
-            "gamesPlayed": 2,
-            "avgPoints": 8.5
+            "name": "MIGUEL MORENO CALVO",
+            "dorsal": "9",
+            "gamesPlayed": 8,
+            "avgPoints": 8.0
           }
         ],
         "roster": [
           {
             "name": "ALEIX JIMENEZ DAGA",
             "dorsal": "5",
-            "gamesPlayed": 9,
-            "avgMinutes": 27.9,
-            "avgPoints": 13.3,
+            "gamesPlayed": 10,
+            "avgMinutes": 28.0,
+            "avgPoints": 13.5,
             "avgT2m": 4.9,
             "avgT3m": 0.9,
-            "totalFtm": 8,
-            "totalFta": 16,
-            "ftPer": 50.0,
-            "avgFouls": 2.7,
-            "avgPlusMinus": 1.6
+            "totalFtm": 10,
+            "totalFta": 18,
+            "ftPer": 55.6,
+            "avgFouls": 2.8,
+            "avgPlusMinus": 2.3
           },
           {
             "name": "JOAN CARLES GOMEZ SORIANO",
             "dorsal": "5",
-            "gamesPlayed": 5,
-            "avgMinutes": 19.7,
-            "avgPoints": 12.4,
+            "gamesPlayed": 6,
+            "avgMinutes": 20.6,
+            "avgPoints": 12.3,
             "avgT2m": 1.2,
             "avgT3m": 3.2,
-            "totalFtm": 2,
-            "totalFta": 3,
-            "ftPer": 66.7,
-            "avgFouls": 1.0,
-            "avgPlusMinus": 1.2
+            "totalFtm": 3,
+            "totalFta": 5,
+            "ftPer": 60.0,
+            "avgFouls": 1.3,
+            "avgPlusMinus": 4.0
           },
           {
             "name": "JOAN CRUZ GIL",
             "dorsal": "22",
-            "gamesPlayed": 10,
-            "avgMinutes": 23.4,
-            "avgPoints": 11.8,
-            "avgT2m": 2.4,
-            "avgT3m": 2.0,
+            "gamesPlayed": 11,
+            "avgMinutes": 23.5,
+            "avgPoints": 11.2,
+            "avgT2m": 2.3,
+            "avgT3m": 1.9,
             "totalFtm": 10,
             "totalFta": 20,
             "ftPer": 50.0,
-            "avgFouls": 2.2,
-            "avgPlusMinus": 0.0
+            "avgFouls": 2.5,
+            "avgPlusMinus": -0.2
           },
           {
             "name": "GERSON DAVID RODAS RUIZ",
             "dorsal": "21",
-            "gamesPlayed": 10,
-            "avgMinutes": 25.0,
-            "avgPoints": 10.7,
+            "gamesPlayed": 11,
+            "avgMinutes": 24.6,
+            "avgPoints": 10.5,
             "avgT2m": 3.6,
             "avgT3m": 0.3,
             "totalFtm": 26,
-            "totalFta": 38,
-            "ftPer": 68.4,
-            "avgFouls": 2.4,
-            "avgPlusMinus": -3.3
-          },
-          {
-            "name": "ORIOL MÁRQUEZ MARTÍN",
-            "dorsal": "2",
-            "gamesPlayed": 2,
-            "avgMinutes": 15.1,
-            "avgPoints": 8.5,
-            "avgT2m": 3.5,
-            "avgT3m": 0.0,
-            "totalFtm": 3,
-            "totalFta": 7,
-            "ftPer": 42.9,
-            "avgFouls": 2.5,
-            "avgPlusMinus": -1.0
+            "totalFta": 40,
+            "ftPer": 65.0,
+            "avgFouls": 2.6,
+            "avgPlusMinus": -4.5
           },
           {
             "name": "MIGUEL MORENO CALVO",
             "dorsal": "9",
-            "gamesPlayed": 7,
-            "avgMinutes": 20.9,
-            "avgPoints": 7.6,
-            "avgT2m": 2.9,
-            "avgT3m": 0.3,
-            "totalFtm": 7,
-            "totalFta": 18,
-            "ftPer": 38.9,
-            "avgFouls": 2.3,
-            "avgPlusMinus": 1.0
+            "gamesPlayed": 8,
+            "avgMinutes": 21.1,
+            "avgPoints": 8.0,
+            "avgT2m": 2.8,
+            "avgT3m": 0.2,
+            "totalFtm": 14,
+            "totalFta": 27,
+            "ftPer": 51.9,
+            "avgFouls": 2.0,
+            "avgPlusMinus": 1.9
+          },
+          {
+            "name": "JOEL RODRÍGUEZ FERNÁNDEZ",
+            "dorsal": "23",
+            "gamesPlayed": 10,
+            "avgMinutes": 22.7,
+            "avgPoints": 7.2,
+            "avgT2m": 1.2,
+            "avgT3m": 1.4,
+            "totalFtm": 6,
+            "totalFta": 11,
+            "ftPer": 54.5,
+            "avgFouls": 2.0,
+            "avgPlusMinus": 2.2
           },
           {
             "name": "JULIAN GARCIA ROLDAN",
@@ -1098,32 +1115,32 @@
             "avgPlusMinus": 1.3
           },
           {
-            "name": "JOEL RODRÍGUEZ FERNÁNDEZ",
-            "dorsal": "23",
-            "gamesPlayed": 9,
-            "avgMinutes": 22.7,
-            "avgPoints": 6.7,
-            "avgT2m": 1.0,
-            "avgT3m": 1.3,
-            "totalFtm": 6,
+            "name": "ORIOL MÁRQUEZ MARTÍN",
+            "dorsal": "2",
+            "gamesPlayed": 3,
+            "avgMinutes": 14.0,
+            "avgPoints": 6.3,
+            "avgT2m": 2.3,
+            "avgT3m": 0.0,
+            "totalFtm": 5,
             "totalFta": 11,
-            "ftPer": 54.5,
-            "avgFouls": 1.8,
-            "avgPlusMinus": 1.6
+            "ftPer": 45.5,
+            "avgFouls": 1.7,
+            "avgPlusMinus": -6.3
           },
           {
             "name": "SAMUEL MANZANO ESTRADA",
             "dorsal": "8",
-            "gamesPlayed": 10,
-            "avgMinutes": 23.2,
-            "avgPoints": 5.3,
-            "avgT2m": 0.6,
+            "gamesPlayed": 11,
+            "avgMinutes": 22.7,
+            "avgPoints": 5.1,
+            "avgT2m": 0.5,
             "avgT3m": 1.2,
             "totalFtm": 5,
             "totalFta": 8,
             "ftPer": 62.5,
-            "avgFouls": 1.7,
-            "avgPlusMinus": -0.1
+            "avgFouls": 1.6,
+            "avgPlusMinus": -1.4
           },
           {
             "name": "ALEX FERNANDEZ CARDENETE",
@@ -1140,20 +1157,6 @@
             "avgPlusMinus": -7.5
           },
           {
-            "name": "PERE CRUZ GIL",
-            "dorsal": "4",
-            "gamesPlayed": 10,
-            "avgMinutes": 20.6,
-            "avgPoints": 2.7,
-            "avgT2m": 0.8,
-            "avgT3m": 0.1,
-            "totalFtm": 8,
-            "totalFta": 12,
-            "ftPer": 66.7,
-            "avgFouls": 1.5,
-            "avgPlusMinus": -1.2
-          },
-          {
             "name": "RODRIGO LOPEZ SALAS",
             "dorsal": "2",
             "gamesPlayed": 6,
@@ -1166,6 +1169,20 @@
             "ftPer": 36.4,
             "avgFouls": 1.2,
             "avgPlusMinus": 1.0
+          },
+          {
+            "name": "PERE CRUZ GIL",
+            "dorsal": "4",
+            "gamesPlayed": 11,
+            "avgMinutes": 20.3,
+            "avgPoints": 2.6,
+            "avgT2m": 0.8,
+            "avgT3m": 0.1,
+            "totalFtm": 8,
+            "totalFta": 12,
+            "ftPer": 66.7,
+            "avgFouls": 1.5,
+            "avgPlusMinus": -2.4
           },
           {
             "name": "MARC ZARAGOZA ROMERO",
@@ -1184,16 +1201,16 @@
           {
             "name": "ENRIQUE BIENVENIDO RODRIGUEZ VILLUENDAS",
             "dorsal": "7",
-            "gamesPlayed": 10,
-            "avgMinutes": 10.5,
-            "avgPoints": 1.2,
+            "gamesPlayed": 11,
+            "avgMinutes": 10.3,
+            "avgPoints": 1.1,
             "avgT2m": 0.3,
             "avgT3m": 0.1,
             "totalFtm": 3,
             "totalFta": 6,
             "ftPer": 50.0,
-            "avgFouls": 1.6,
-            "avgPlusMinus": -0.8
+            "avgFouls": 1.8,
+            "avgPlusMinus": -1.6
           }
         ]
       }
@@ -1201,8 +1218,28 @@
     "senior-c-masc": {
       "standings": [
         {
-          "teamId": "88652",
+          "teamId": "89243",
           "rank": "1",
+          "played": "11",
+          "won": "8",
+          "lost": "3",
+          "notPresented": "0",
+          "pointsFor": "764",
+          "pointsAgainst": "671",
+          "leaguePoints": "19",
+          "streak": [
+            "win",
+            "win",
+            "loss",
+            "loss",
+            "win"
+          ],
+          "name": "CB VILADECANS B",
+          "isUs": false
+        },
+        {
+          "teamId": "88652",
+          "rank": "2",
           "played": "11",
           "won": "8",
           "lost": "3",
@@ -1222,7 +1259,7 @@
         },
         {
           "teamId": "90835",
-          "rank": "2",
+          "rank": "3",
           "played": "10",
           "won": "8",
           "lost": "2",
@@ -1241,28 +1278,28 @@
           "isUs": false
         },
         {
-          "teamId": "89243",
-          "rank": "3",
-          "played": "10",
+          "teamId": "90652",
+          "rank": "4",
+          "played": "11",
           "won": "7",
-          "lost": "3",
+          "lost": "4",
           "notPresented": "0",
-          "pointsFor": "677",
-          "pointsAgainst": "612",
-          "leaguePoints": "17",
+          "pointsFor": "671",
+          "pointsAgainst": "634",
+          "leaguePoints": "18",
           "streak": [
             "win",
             "win",
+            "win",
             "loss",
-            "loss",
-            "loss"
+            "win"
           ],
-          "name": "CB VILADECANS B",
+          "name": "BASKET ESPLUGUES A",
           "isUs": false
         },
         {
           "teamId": "89390",
-          "rank": "4",
+          "rank": "5",
           "played": "11",
           "won": "6",
           "lost": "5",
@@ -1282,7 +1319,7 @@
         },
         {
           "teamId": "90540",
-          "rank": "5",
+          "rank": "6",
           "played": "11",
           "won": "6",
           "lost": "5",
@@ -1302,7 +1339,7 @@
         },
         {
           "teamId": "89300",
-          "rank": "6",
+          "rank": "7",
           "played": "9",
           "won": "7",
           "lost": "2",
@@ -1318,26 +1355,6 @@
             "loss"
           ],
           "name": "U.E. GAUDI-FORUS SARDENYA BLANC",
-          "isUs": false
-        },
-        {
-          "teamId": "90652",
-          "rank": "7",
-          "played": "10",
-          "won": "6",
-          "lost": "4",
-          "notPresented": "0",
-          "pointsFor": "606",
-          "pointsAgainst": "571",
-          "leaguePoints": "16",
-          "streak": [
-            "win",
-            "win",
-            "win",
-            "loss",
-            "loss"
-          ],
-          "name": "BASKET ESPLUGUES A",
           "isUs": false
         },
         {
@@ -1403,13 +1420,13 @@
         {
           "teamId": "90860",
           "rank": "11",
-          "played": "9",
+          "played": "10",
           "won": "4",
-          "lost": "5",
+          "lost": "6",
           "notPresented": "0",
-          "pointsFor": "563",
-          "pointsAgainst": "567",
-          "leaguePoints": "13",
+          "pointsFor": "622",
+          "pointsAgainst": "654",
+          "leaguePoints": "14",
           "streak": [
             "loss",
             "loss",
@@ -1423,13 +1440,13 @@
         {
           "teamId": "88832",
           "rank": "12",
-          "played": "10",
+          "played": "11",
           "won": "3",
-          "lost": "7",
+          "lost": "8",
           "notPresented": "0",
-          "pointsFor": "540",
-          "pointsAgainst": "634",
-          "leaguePoints": "13",
+          "pointsFor": "603",
+          "pointsAgainst": "699",
+          "leaguePoints": "14",
           "streak": [
             "win",
             "loss",
@@ -1481,7 +1498,7 @@
           "isUs": false
         }
       ],
-      "standingsUpdatedAt": "2026-12-20T16:04:00.244951+01:00",
+      "standingsUpdatedAt": "2026-12-20T20:28:39.754247+01:00",
       "matchId": "10251",
       "date": "20/12/2026",
       "time": "17:45",
@@ -1493,13 +1510,13 @@
       "ownStanding": {
         "teamId": "88832",
         "rank": "12",
-        "played": "10",
+        "played": "11",
         "won": "3",
-        "lost": "7",
+        "lost": "8",
         "notPresented": "0",
-        "pointsFor": "540",
-        "pointsAgainst": "634",
-        "leaguePoints": "13",
+        "pointsFor": "603",
+        "pointsAgainst": "699",
+        "leaguePoints": "14",
         "streak": [
           "win",
           "loss",
@@ -1510,42 +1527,59 @@
       },
       "opponentStanding": {
         "teamId": "90652",
-        "rank": "7",
-        "played": "10",
-        "won": "6",
+        "rank": "4",
+        "played": "11",
+        "won": "7",
         "lost": "4",
         "notPresented": "0",
-        "pointsFor": "606",
-        "pointsAgainst": "571",
-        "leaguePoints": "16",
+        "pointsFor": "671",
+        "pointsAgainst": "634",
+        "leaguePoints": "18",
         "streak": [
           "win",
           "win",
           "win",
           "loss",
-          "loss"
+          "win"
         ]
       },
+      "opponentTopScorers": [
+        {
+          "name": "DANIEL CEJAS CASTILLA",
+          "dorsal": "23",
+          "points": 15
+        },
+        {
+          "name": "POL MORENO MENA",
+          "dorsal": "41",
+          "points": 14
+        },
+        {
+          "name": "XAVIER GARCÍA ALONSO",
+          "dorsal": "42",
+          "points": 9
+        }
+      ],
       "opponentSeason": {
         "season": "2026-2027",
         "category": "2A. TERRITORIAL SÈNIOR MASCULÍ",
         "venueName": "CEM LES MORERES",
-        "gamesPlayed": 10,
-        "wins": 6,
+        "gamesPlayed": 11,
+        "wins": 7,
         "losses": 4,
-        "avgPointsFor": 60.6,
-        "avgPointsAgainst": 57.1,
+        "avgPointsFor": 61.0,
+        "avgPointsAgainst": 57.6,
         "topScorers": [
           {
             "name": "DANIEL CEJAS CASTILLA",
             "dorsal": "00",
-            "gamesPlayed": 8,
-            "avgPoints": 10.2
+            "gamesPlayed": 9,
+            "avgPoints": 10.8
           },
           {
             "name": "XAVIER GARCÍA ALONSO",
             "dorsal": "42",
-            "gamesPlayed": 9,
+            "gamesPlayed": 10,
             "avgPoints": 8.7
           },
           {
@@ -1555,46 +1589,46 @@
             "avgPoints": 8.6
           },
           {
-            "name": "DIEGO TORRAS BALCELLS",
-            "dorsal": "24",
-            "gamesPlayed": 8,
-            "avgPoints": 8.2
+            "name": "POL MORENO MENA",
+            "dorsal": "41",
+            "gamesPlayed": 9,
+            "avgPoints": 8.0
           },
           {
-            "name": "MARCEL MORENO MENA",
-            "dorsal": "14",
+            "name": "DIEGO TORRAS BALCELLS",
+            "dorsal": "24",
             "gamesPlayed": 9,
-            "avgPoints": 7.9
+            "avgPoints": 8.0
           }
         ],
         "roster": [
           {
             "name": "DANIEL CEJAS CASTILLA",
             "dorsal": "00",
-            "gamesPlayed": 8,
-            "avgMinutes": 22.6,
-            "avgPoints": 10.2,
-            "avgT2m": 2.4,
+            "gamesPlayed": 9,
+            "avgMinutes": 23.0,
+            "avgPoints": 10.8,
+            "avgT2m": 2.6,
             "avgT3m": 1.1,
-            "totalFtm": 17,
-            "totalFta": 35,
-            "ftPer": 48.6,
+            "totalFtm": 21,
+            "totalFta": 40,
+            "ftPer": 52.5,
             "avgFouls": 2.6,
-            "avgPlusMinus": -0.9
+            "avgPlusMinus": -1.2
           },
           {
             "name": "XAVIER GARCÍA ALONSO",
             "dorsal": "42",
-            "gamesPlayed": 9,
-            "avgMinutes": 23.2,
+            "gamesPlayed": 10,
+            "avgMinutes": 22.2,
             "avgPoints": 8.7,
             "avgT2m": 2.1,
             "avgT3m": 0.6,
-            "totalFtm": 25,
-            "totalFta": 41,
-            "ftPer": 61.0,
-            "avgFouls": 2.3,
-            "avgPlusMinus": 4.9
+            "totalFtm": 27,
+            "totalFta": 45,
+            "ftPer": 60.0,
+            "avgFouls": 2.4,
+            "avgPlusMinus": 4.7
           },
           {
             "name": "DANIEL YESTE MESAS",
@@ -1611,46 +1645,46 @@
             "avgPlusMinus": 0.1
           },
           {
+            "name": "POL MORENO MENA",
+            "dorsal": "41",
+            "gamesPlayed": 9,
+            "avgMinutes": 25.1,
+            "avgPoints": 8.0,
+            "avgT2m": 3.0,
+            "avgT3m": 0.0,
+            "totalFtm": 18,
+            "totalFta": 28,
+            "ftPer": 64.3,
+            "avgFouls": 2.2,
+            "avgPlusMinus": 0.3
+          },
+          {
             "name": "DIEGO TORRAS BALCELLS",
             "dorsal": "24",
-            "gamesPlayed": 8,
-            "avgMinutes": 18.4,
-            "avgPoints": 8.2,
-            "avgT2m": 2.5,
+            "gamesPlayed": 9,
+            "avgMinutes": 18.1,
+            "avgPoints": 8.0,
+            "avgT2m": 2.6,
             "avgT3m": 0.6,
             "totalFtm": 11,
-            "totalFta": 33,
-            "ftPer": 33.3,
+            "totalFta": 35,
+            "ftPer": 31.4,
             "avgFouls": 3.4,
-            "avgPlusMinus": 6.0
+            "avgPlusMinus": 3.4
           },
           {
             "name": "MARCEL MORENO MENA",
             "dorsal": "14",
-            "gamesPlayed": 9,
+            "gamesPlayed": 10,
             "avgMinutes": 21.7,
-            "avgPoints": 7.9,
-            "avgT2m": 3.1,
+            "avgPoints": 7.5,
+            "avgT2m": 2.9,
             "avgT3m": 0.2,
-            "totalFtm": 9,
-            "totalFta": 24,
-            "ftPer": 37.5,
-            "avgFouls": 1.9,
-            "avgPlusMinus": 2.7
-          },
-          {
-            "name": "POL MORENO MENA",
-            "dorsal": "41",
-            "gamesPlayed": 8,
-            "avgMinutes": 24.2,
-            "avgPoints": 7.2,
-            "avgT2m": 2.6,
-            "avgT3m": 0.0,
-            "totalFtm": 16,
-            "totalFta": 26,
-            "ftPer": 61.5,
-            "avgFouls": 2.4,
-            "avgPlusMinus": -0.6
+            "totalFtm": 11,
+            "totalFta": 28,
+            "ftPer": 39.3,
+            "avgFouls": 2.0,
+            "avgPlusMinus": 2.5
           },
           {
             "name": "IVAN CEJAS CASTILLA",
@@ -1669,30 +1703,44 @@
           {
             "name": "CRISTIAN JAVIER TENORIO VILLEGAS",
             "dorsal": "61",
-            "gamesPlayed": 9,
-            "avgMinutes": 21.5,
-            "avgPoints": 6.0,
-            "avgT2m": 2.0,
-            "avgT3m": 0.4,
+            "gamesPlayed": 10,
+            "avgMinutes": 21.6,
+            "avgPoints": 5.7,
+            "avgT2m": 1.8,
+            "avgT3m": 0.5,
             "totalFtm": 6,
             "totalFta": 19,
             "ftPer": 31.6,
-            "avgFouls": 2.8,
-            "avgPlusMinus": 4.2
+            "avgFouls": 3.0,
+            "avgPlusMinus": 4.7
           },
           {
             "name": "DANIEL CARRILLO GARCIA",
             "dorsal": "7",
-            "gamesPlayed": 9,
-            "avgMinutes": 17.6,
-            "avgPoints": 3.2,
+            "gamesPlayed": 10,
+            "avgMinutes": 18.6,
+            "avgPoints": 3.7,
             "avgT2m": 0.8,
-            "avgT3m": 0.3,
-            "totalFtm": 6,
-            "totalFta": 26,
-            "ftPer": 23.1,
-            "avgFouls": 2.7,
-            "avgPlusMinus": 3.9
+            "avgT3m": 0.4,
+            "totalFtm": 9,
+            "totalFta": 30,
+            "ftPer": 30.0,
+            "avgFouls": 2.8,
+            "avgPlusMinus": 3.8
+          },
+          {
+            "name": "OSCAR MUSACHS RIVAS",
+            "dorsal": "9",
+            "gamesPlayed": 11,
+            "avgMinutes": 19.7,
+            "avgPoints": 3.4,
+            "avgT2m": 1.0,
+            "avgT3m": 0.2,
+            "totalFtm": 9,
+            "totalFta": 22,
+            "ftPer": 40.9,
+            "avgFouls": 1.6,
+            "avgPlusMinus": 1.2
           },
           {
             "name": "JHON GERNIN BANEGAS GUZMAN",
@@ -1709,32 +1757,18 @@
             "avgPlusMinus": 3.5
           },
           {
-            "name": "OSCAR MUSACHS RIVAS",
-            "dorsal": "9",
-            "gamesPlayed": 10,
-            "avgMinutes": 20.0,
-            "avgPoints": 3.1,
-            "avgT2m": 0.8,
-            "avgT3m": 0.2,
-            "totalFtm": 9,
-            "totalFta": 22,
-            "ftPer": 40.9,
-            "avgFouls": 1.7,
-            "avgPlusMinus": 0.5
-          },
-          {
             "name": "JOSHUA RAMON AREVALO",
             "dorsal": "11",
-            "gamesPlayed": 9,
-            "avgMinutes": 21.5,
-            "avgPoints": 2.7,
+            "gamesPlayed": 10,
+            "avgMinutes": 21.6,
+            "avgPoints": 2.4,
             "avgT2m": 0.4,
             "avgT3m": 0.2,
             "totalFtm": 10,
             "totalFta": 16,
             "ftPer": 62.5,
-            "avgFouls": 1.7,
-            "avgPlusMinus": -1.8
+            "avgFouls": 1.6,
+            "avgPlusMinus": -1.7
           },
           {
             "name": "MICHAEL JADIEL NOGUERO NDONG",
@@ -1810,8 +1844,28 @@
           "isUs": false
         },
         {
-          "teamId": "89526",
+          "teamId": "90602",
           "rank": "3",
+          "played": "10",
+          "won": "6",
+          "lost": "4",
+          "notPresented": "0",
+          "pointsFor": "671",
+          "pointsAgainst": "612",
+          "leaguePoints": "16",
+          "streak": [
+            "win",
+            "loss",
+            "win",
+            "loss",
+            "win"
+          ],
+          "name": "BASQUET NEUS",
+          "isUs": false
+        },
+        {
+          "teamId": "89526",
+          "rank": "4",
           "played": "10",
           "won": "6",
           "lost": "4",
@@ -1830,8 +1884,28 @@
           "isUs": false
         },
         {
+          "teamId": "91187",
+          "rank": "5",
+          "played": "11",
+          "won": "5",
+          "lost": "6",
+          "notPresented": "0",
+          "pointsFor": "685",
+          "pointsAgainst": "702",
+          "leaguePoints": "16",
+          "streak": [
+            "loss",
+            "win",
+            "loss",
+            "win",
+            "loss"
+          ],
+          "name": "A.BÀSQUET BUFALÀ",
+          "isUs": false
+        },
+        {
           "teamId": "92378",
-          "rank": "4",
+          "rank": "6",
           "played": "9",
           "won": "6",
           "lost": "3",
@@ -1851,7 +1925,7 @@
         },
         {
           "teamId": "88852",
-          "rank": "5",
+          "rank": "7",
           "played": "9",
           "won": "6",
           "lost": "3",
@@ -1870,28 +1944,8 @@
           "isUs": false
         },
         {
-          "teamId": "91187",
-          "rank": "6",
-          "played": "10",
-          "won": "5",
-          "lost": "5",
-          "notPresented": "0",
-          "pointsFor": "617",
-          "pointsAgainst": "623",
-          "leaguePoints": "15",
-          "streak": [
-            "loss",
-            "win",
-            "loss",
-            "win",
-            "loss"
-          ],
-          "name": "A.BÀSQUET BUFALÀ",
-          "isUs": false
-        },
-        {
           "teamId": "89069",
-          "rank": "7",
+          "rank": "8",
           "played": "10",
           "won": "5",
           "lost": "5",
@@ -1907,26 +1961,6 @@
             "win"
           ],
           "name": "C.B. CIC",
-          "isUs": false
-        },
-        {
-          "teamId": "90602",
-          "rank": "8",
-          "played": "9",
-          "won": "5",
-          "lost": "4",
-          "notPresented": "0",
-          "pointsFor": "592",
-          "pointsAgainst": "544",
-          "leaguePoints": "14",
-          "streak": [
-            "win",
-            "loss",
-            "win",
-            "loss",
-            "loss"
-          ],
-          "name": "BASQUET NEUS",
           "isUs": false
         },
         {
@@ -2030,7 +2064,7 @@
           "isUs": false
         }
       ],
-      "standingsUpdatedAt": "2026-12-20T16:04:10.079281+01:00",
+      "standingsUpdatedAt": "2026-12-20T20:29:00.571198+01:00",
       "matchId": "10605",
       "date": "20/12/2026",
       "time": "19:30",
@@ -2059,7 +2093,7 @@
       },
       "opponentStanding": {
         "teamId": "88852",
-        "rank": "5",
+        "rank": "7",
         "played": "9",
         "won": "6",
         "lost": "3",
@@ -2325,8 +2359,28 @@
           "isUs": false
         },
         {
-          "teamId": "90404",
+          "teamId": "88695",
           "rank": "2",
+          "played": "11",
+          "won": "7",
+          "lost": "4",
+          "notPresented": "0",
+          "pointsFor": "742",
+          "pointsAgainst": "627",
+          "leaguePoints": "18",
+          "streak": [
+            "win",
+            "loss",
+            "win",
+            "loss",
+            "win"
+          ],
+          "name": "CB CIUTAT VELLA",
+          "isUs": false
+        },
+        {
+          "teamId": "90404",
+          "rank": "3",
           "played": "11",
           "won": "7",
           "lost": "4",
@@ -2346,7 +2400,7 @@
         },
         {
           "teamId": "89448",
-          "rank": "3",
+          "rank": "4",
           "played": "9",
           "won": "8",
           "lost": "1",
@@ -2362,26 +2416,6 @@
             "win"
           ],
           "name": "UB SANT ADRIA",
-          "isUs": false
-        },
-        {
-          "teamId": "88695",
-          "rank": "4",
-          "played": "10",
-          "won": "6",
-          "lost": "4",
-          "notPresented": "0",
-          "pointsFor": "685",
-          "pointsAgainst": "591",
-          "leaguePoints": "16",
-          "streak": [
-            "win",
-            "loss",
-            "win",
-            "loss",
-            "loss"
-          ],
-          "name": "CB CIUTAT VELLA",
           "isUs": false
         },
         {
@@ -2527,13 +2561,13 @@
         {
           "teamId": "88827",
           "rank": "12",
-          "played": "8",
+          "played": "9",
           "won": "1",
-          "lost": "7",
+          "lost": "8",
           "notPresented": "0",
-          "pointsFor": "380",
-          "pointsAgainst": "570",
-          "leaguePoints": "9",
+          "pointsFor": "416",
+          "pointsAgainst": "627",
+          "leaguePoints": "10",
           "streak": [
             "loss",
             "loss",
@@ -2545,7 +2579,7 @@
           "isUs": true
         }
       ],
-      "standingsUpdatedAt": "2026-12-20T16:04:29.187925+01:00",
+      "standingsUpdatedAt": "2026-12-20T20:29:18.948275+01:00",
       "matchId": "19415",
       "date": "20/12/2026",
       "time": "17:30",
@@ -2557,13 +2591,13 @@
       "ownStanding": {
         "teamId": "88827",
         "rank": "12",
-        "played": "8",
+        "played": "9",
         "won": "1",
-        "lost": "7",
+        "lost": "8",
         "notPresented": "0",
-        "pointsFor": "380",
-        "pointsAgainst": "570",
-        "leaguePoints": "9",
+        "pointsFor": "416",
+        "pointsAgainst": "627",
+        "leaguePoints": "10",
         "streak": [
           "loss",
           "loss",
@@ -2574,31 +2608,48 @@
       },
       "opponentStanding": {
         "teamId": "88695",
-        "rank": "4",
-        "played": "10",
-        "won": "6",
+        "rank": "2",
+        "played": "11",
+        "won": "7",
         "lost": "4",
         "notPresented": "0",
-        "pointsFor": "685",
-        "pointsAgainst": "591",
-        "leaguePoints": "16",
+        "pointsFor": "742",
+        "pointsAgainst": "627",
+        "leaguePoints": "18",
         "streak": [
           "win",
           "loss",
           "win",
           "loss",
-          "loss"
+          "win"
         ]
       },
+      "opponentTopScorers": [
+        {
+          "name": "PAU BUENO VIVES",
+          "dorsal": "4",
+          "points": 13
+        },
+        {
+          "name": "POL HERNANDEZ SAMPEDRO",
+          "dorsal": "9",
+          "points": 8
+        },
+        {
+          "name": "JOAN VICENS CANET",
+          "dorsal": "19",
+          "points": 8
+        }
+      ],
       "opponentSeason": {
         "season": "2026-2027",
         "category": "C.C. SOTS-20 MASCULÍ NIVELL A-1",
         "venueName": "CEM PARC DE LA CIUTADELLA",
-        "gamesPlayed": 10,
-        "wins": 6,
+        "gamesPlayed": 11,
+        "wins": 7,
         "losses": 4,
-        "avgPointsFor": 68.5,
-        "avgPointsAgainst": 59.1,
+        "avgPointsFor": 67.5,
+        "avgPointsAgainst": 57.0,
         "topScorers": [
           {
             "name": "JORDAN JESUS CABRERA DÍAZ",
@@ -2609,26 +2660,26 @@
           {
             "name": "CARLES REDA PISA",
             "dorsal": "7",
-            "gamesPlayed": 9,
-            "avgPoints": 16.9
+            "gamesPlayed": 10,
+            "avgPoints": 15.7
           },
           {
             "name": "PAU BUENO VIVES",
             "dorsal": "4",
-            "gamesPlayed": 10,
-            "avgPoints": 12.1
+            "gamesPlayed": 11,
+            "avgPoints": 12.2
           },
           {
             "name": "TEO SÁNCHEZ CORPAS",
             "dorsal": "1",
-            "gamesPlayed": 9,
-            "avgPoints": 11.8
+            "gamesPlayed": 10,
+            "avgPoints": 11.1
           },
           {
             "name": "JOAN VICENS CANET",
             "dorsal": "19",
-            "gamesPlayed": 10,
-            "avgPoints": 9.7
+            "gamesPlayed": 11,
+            "avgPoints": 9.5
           }
         ],
         "roster": [
@@ -2649,114 +2700,114 @@
           {
             "name": "CARLES REDA PISA",
             "dorsal": "7",
-            "gamesPlayed": 9,
-            "avgMinutes": 26.9,
-            "avgPoints": 16.9,
-            "avgT2m": 3.2,
-            "avgT3m": 2.6,
+            "gamesPlayed": 10,
+            "avgMinutes": 25.6,
+            "avgPoints": 15.7,
+            "avgT2m": 3.0,
+            "avgT3m": 2.4,
             "totalFtm": 25,
             "totalFta": 39,
             "ftPer": 64.1,
             "avgFouls": 2.3,
-            "avgPlusMinus": 9.4
+            "avgPlusMinus": 9.8
           },
           {
             "name": "PAU BUENO VIVES",
             "dorsal": "4",
-            "gamesPlayed": 10,
-            "avgMinutes": 31.8,
-            "avgPoints": 12.1,
-            "avgT2m": 3.7,
-            "avgT3m": 0.1,
-            "totalFtm": 44,
-            "totalFta": 59,
-            "ftPer": 74.6,
-            "avgFouls": 1.1,
-            "avgPlusMinus": 10.5
+            "gamesPlayed": 11,
+            "avgMinutes": 31.6,
+            "avgPoints": 12.2,
+            "avgT2m": 3.6,
+            "avgT3m": 0.2,
+            "totalFtm": 48,
+            "totalFta": 65,
+            "ftPer": 73.8,
+            "avgFouls": 1.2,
+            "avgPlusMinus": 11.5
           },
           {
             "name": "TEO SÁNCHEZ CORPAS",
             "dorsal": "1",
-            "gamesPlayed": 9,
-            "avgMinutes": 28.4,
-            "avgPoints": 11.8,
-            "avgT2m": 3.0,
+            "gamesPlayed": 10,
+            "avgMinutes": 27.8,
+            "avgPoints": 11.1,
+            "avgT2m": 2.8,
             "avgT3m": 1.4,
             "totalFtm": 13,
             "totalFta": 24,
             "ftPer": 54.2,
-            "avgFouls": 3.6,
-            "avgPlusMinus": 2.4
+            "avgFouls": 3.5,
+            "avgPlusMinus": 3.4
           },
           {
             "name": "JOAN VICENS CANET",
             "dorsal": "19",
-            "gamesPlayed": 10,
-            "avgMinutes": 28.2,
-            "avgPoints": 9.7,
+            "gamesPlayed": 11,
+            "avgMinutes": 27.7,
+            "avgPoints": 9.5,
             "avgT2m": 4.3,
             "avgT3m": 0.0,
             "totalFtm": 11,
             "totalFta": 20,
             "ftPer": 55.0,
-            "avgFouls": 2.3,
-            "avgPlusMinus": 6.6
+            "avgFouls": 2.2,
+            "avgPlusMinus": 8.0
           },
           {
             "name": "MARIO BIWOTA FAGES SAIZ",
             "dorsal": "12",
-            "gamesPlayed": 10,
-            "avgMinutes": 22.5,
-            "avgPoints": 7.6,
+            "gamesPlayed": 11,
+            "avgMinutes": 22.7,
+            "avgPoints": 7.4,
             "avgT2m": 1.5,
             "avgT3m": 1.3,
             "totalFtm": 7,
             "totalFta": 11,
             "ftPer": 63.6,
-            "avgFouls": 2.0,
-            "avgPlusMinus": 2.1
+            "avgFouls": 2.2,
+            "avgPlusMinus": 2.4
           },
           {
             "name": "POL HERNANDEZ SAMPEDRO",
             "dorsal": "9",
-            "gamesPlayed": 9,
-            "avgMinutes": 24.4,
-            "avgPoints": 5.0,
-            "avgT2m": 1.9,
+            "gamesPlayed": 10,
+            "avgMinutes": 24.8,
+            "avgPoints": 5.3,
+            "avgT2m": 2.1,
             "avgT3m": 0.0,
             "totalFtm": 11,
-            "totalFta": 16,
-            "ftPer": 68.8,
-            "avgFouls": 3.2,
-            "avgPlusMinus": 5.3
+            "totalFta": 18,
+            "ftPer": 61.1,
+            "avgFouls": 3.3,
+            "avgPlusMinus": 6.2
           },
           {
             "name": "LUCAS JORQUERA MELLA",
             "dorsal": "10",
-            "gamesPlayed": 9,
+            "gamesPlayed": 10,
             "avgMinutes": 15.4,
-            "avgPoints": 2.8,
-            "avgT2m": 1.3,
+            "avgPoints": 2.9,
+            "avgT2m": 1.4,
             "avgT3m": 0.0,
             "totalFtm": 1,
             "totalFta": 2,
             "ftPer": 50.0,
             "avgFouls": 1.8,
-            "avgPlusMinus": 2.3
+            "avgPlusMinus": 2.4
           },
           {
             "name": "MARTI FERNANDEZ GARCIA",
             "dorsal": "32",
-            "gamesPlayed": 9,
-            "avgMinutes": 10.9,
-            "avgPoints": 1.9,
-            "avgT2m": 0.8,
+            "gamesPlayed": 10,
+            "avgMinutes": 10.7,
+            "avgPoints": 2.1,
+            "avgT2m": 0.9,
             "avgT3m": 0.1,
             "totalFtm": 0,
             "totalFta": 0,
             "ftPer": 0.0,
-            "avgFouls": 2.4,
-            "avgPlusMinus": 2.0
+            "avgFouls": 2.5,
+            "avgPlusMinus": 3.4
           },
           {
             "name": "YOUSSEF MAHBOUB ABDELLAOUI",
@@ -2773,32 +2824,32 @@
             "avgPlusMinus": -3.5
           },
           {
+            "name": "JUAN DIEGO NAVAJAS ACACIO",
+            "dorsal": "9",
+            "gamesPlayed": 8,
+            "avgMinutes": 8.1,
+            "avgPoints": 1.4,
+            "avgT2m": 0.2,
+            "avgT3m": 0.2,
+            "totalFtm": 1,
+            "totalFta": 2,
+            "ftPer": 50.0,
+            "avgFouls": 2.1,
+            "avgPlusMinus": 3.1
+          },
+          {
             "name": "ALBERT TRIFOL CLEMENTE",
             "dorsal": "66",
-            "gamesPlayed": 10,
-            "avgMinutes": 12.3,
-            "avgPoints": 1.1,
+            "gamesPlayed": 11,
+            "avgMinutes": 12.5,
+            "avgPoints": 1.2,
             "avgT2m": 0.5,
             "avgT3m": 0.0,
             "totalFtm": 1,
             "totalFta": 6,
             "ftPer": 16.7,
-            "avgFouls": 1.5,
-            "avgPlusMinus": 5.5
-          },
-          {
-            "name": "JUAN DIEGO NAVAJAS ACACIO",
-            "dorsal": "9",
-            "gamesPlayed": 7,
-            "avgMinutes": 6.7,
-            "avgPoints": 1.1,
-            "avgT2m": 0.3,
-            "avgT3m": 0.1,
-            "totalFtm": 1,
-            "totalFta": 2,
-            "ftPer": 50.0,
-            "avgFouls": 2.3,
-            "avgPlusMinus": 2.9
+            "avgFouls": 1.6,
+            "avgPlusMinus": 4.4
           },
           {
             "name": "LEON GAVILAN GABRIELE",
@@ -2856,19 +2907,19 @@
         {
           "teamId": "93312",
           "rank": "2",
-          "played": "9",
-          "won": "7",
+          "played": "10",
+          "won": "8",
           "lost": "2",
           "notPresented": "0",
-          "pointsFor": "508",
-          "pointsAgainst": "413",
-          "leaguePoints": "16",
+          "pointsFor": "603",
+          "pointsAgainst": "475",
+          "leaguePoints": "18",
           "streak": [
             "win",
             "win",
             "win",
             "win",
-            "loss"
+            "win"
           ],
           "name": "BASQUET NEUS B",
           "isUs": false
@@ -2916,13 +2967,13 @@
         {
           "teamId": "88828",
           "rank": "5",
-          "played": "9",
+          "played": "10",
           "won": "4",
-          "lost": "5",
+          "lost": "6",
           "notPresented": "0",
-          "pointsFor": "454",
-          "pointsAgainst": "512",
-          "leaguePoints": "13",
+          "pointsFor": "516",
+          "pointsAgainst": "607",
+          "leaguePoints": "14",
           "streak": [
             "win",
             "loss",
@@ -2954,7 +3005,7 @@
           "isUs": false
         }
       ],
-      "standingsUpdatedAt": "2026-12-20T16:04:39.292802+01:00",
+      "standingsUpdatedAt": "2026-12-20T20:29:40.651009+01:00",
       "matchId": "29250",
       "date": "20/12/2026",
       "time": "16:00",
@@ -2966,13 +3017,13 @@
       "ownStanding": {
         "teamId": "88828",
         "rank": "5",
-        "played": "9",
+        "played": "10",
         "won": "4",
-        "lost": "5",
+        "lost": "6",
         "notPresented": "0",
-        "pointsFor": "454",
-        "pointsAgainst": "512",
-        "leaguePoints": "13",
+        "pointsFor": "516",
+        "pointsAgainst": "607",
+        "leaguePoints": "14",
         "streak": [
           "win",
           "loss",
@@ -2984,30 +3035,47 @@
       "opponentStanding": {
         "teamId": "93312",
         "rank": "2",
-        "played": "9",
-        "won": "7",
+        "played": "10",
+        "won": "8",
         "lost": "2",
         "notPresented": "0",
-        "pointsFor": "508",
-        "pointsAgainst": "413",
-        "leaguePoints": "16",
+        "pointsFor": "603",
+        "pointsAgainst": "475",
+        "leaguePoints": "18",
         "streak": [
           "win",
           "win",
           "win",
           "win",
-          "loss"
+          "win"
         ]
       },
+      "opponentTopScorers": [
+        {
+          "name": "ALEX TOMAS VIDAL",
+          "dorsal": "22",
+          "points": 22
+        },
+        {
+          "name": "FERRAN HINOJOSA ONRUBIA",
+          "dorsal": "91",
+          "points": 13
+        },
+        {
+          "name": "ALEX BELENGUER CABALLERO",
+          "dorsal": "0",
+          "points": 12
+        }
+      ],
       "opponentSeason": {
         "season": "2026-2027",
         "category": "C.T. JÚNIOR MASCULÍ PROMOCIÓ",
         "venueName": "PAVELLO LA BASTIDA",
-        "gamesPlayed": 9,
-        "wins": 7,
+        "gamesPlayed": 10,
+        "wins": 8,
         "losses": 2,
-        "avgPointsFor": 56.4,
-        "avgPointsAgainst": 45.9,
+        "avgPointsFor": 60.3,
+        "avgPointsAgainst": 47.5,
         "topScorers": [
           {
             "name": "HECTOR DIAZ GRAU",
@@ -3018,20 +3086,20 @@
           {
             "name": "ERIC JIMENEZ SANCHIS",
             "dorsal": "23",
-            "gamesPlayed": 9,
-            "avgPoints": 12.1
+            "gamesPlayed": 10,
+            "avgPoints": 11.7
           },
           {
             "name": "LEO BAENA TORRES",
             "dorsal": "11",
-            "gamesPlayed": 6,
-            "avgPoints": 11.8
+            "gamesPlayed": 7,
+            "avgPoints": 11.4
           },
           {
             "name": "FERRAN HINOJOSA ONRUBIA",
             "dorsal": "91",
-            "gamesPlayed": 3,
-            "avgPoints": 9.0
+            "gamesPlayed": 4,
+            "avgPoints": 10.0
           },
           {
             "name": "VICTOR MUÑOZ MARTINEZ",
@@ -3058,44 +3126,44 @@
           {
             "name": "ERIC JIMENEZ SANCHIS",
             "dorsal": "23",
-            "gamesPlayed": 9,
-            "avgMinutes": 27.2,
-            "avgPoints": 12.1,
-            "avgT2m": 3.9,
-            "avgT3m": 0.9,
-            "totalFtm": 15,
-            "totalFta": 29,
-            "ftPer": 51.7,
-            "avgFouls": 2.2,
-            "avgPlusMinus": 12.4
+            "gamesPlayed": 10,
+            "avgMinutes": 27.4,
+            "avgPoints": 11.7,
+            "avgT2m": 3.8,
+            "avgT3m": 0.8,
+            "totalFtm": 17,
+            "totalFta": 31,
+            "ftPer": 54.8,
+            "avgFouls": 2.4,
+            "avgPlusMinus": 12.8
           },
           {
             "name": "LEO BAENA TORRES",
             "dorsal": "11",
-            "gamesPlayed": 6,
-            "avgMinutes": 28.0,
-            "avgPoints": 11.8,
-            "avgT2m": 3.7,
+            "gamesPlayed": 7,
+            "avgMinutes": 27.5,
+            "avgPoints": 11.4,
+            "avgT2m": 3.6,
             "avgT3m": 1.0,
             "totalFtm": 9,
             "totalFta": 21,
             "ftPer": 42.9,
-            "avgFouls": 1.8,
-            "avgPlusMinus": 3.7
+            "avgFouls": 2.0,
+            "avgPlusMinus": 6.4
           },
           {
             "name": "FERRAN HINOJOSA ONRUBIA",
             "dorsal": "91",
-            "gamesPlayed": 3,
+            "gamesPlayed": 4,
             "avgMinutes": 15.4,
-            "avgPoints": 9.0,
-            "avgT2m": 3.3,
-            "avgT3m": 0.7,
+            "avgPoints": 10.0,
+            "avgT2m": 3.8,
+            "avgT3m": 0.8,
             "totalFtm": 1,
-            "totalFta": 4,
-            "ftPer": 25.0,
+            "totalFta": 6,
+            "ftPer": 16.7,
             "avgFouls": 2.0,
-            "avgPlusMinus": 8.7
+            "avgPlusMinus": 12.2
           },
           {
             "name": "VICTOR MUÑOZ MARTINEZ",
@@ -3114,16 +3182,30 @@
           {
             "name": "GUILLEM HERNANDEZ CARPIO",
             "dorsal": "8",
-            "gamesPlayed": 5,
-            "avgMinutes": 20.4,
-            "avgPoints": 8.0,
-            "avgT2m": 3.4,
-            "avgT3m": 0.2,
+            "gamesPlayed": 6,
+            "avgMinutes": 18.9,
+            "avgPoints": 8.3,
+            "avgT2m": 3.2,
+            "avgT3m": 0.5,
             "totalFtm": 3,
             "totalFta": 6,
             "ftPer": 50.0,
-            "avgFouls": 0.8,
-            "avgPlusMinus": 7.8
+            "avgFouls": 1.0,
+            "avgPlusMinus": 8.7
+          },
+          {
+            "name": "ALEX TOMAS VIDAL",
+            "dorsal": "22",
+            "gamesPlayed": 9,
+            "avgMinutes": 24.9,
+            "avgPoints": 8.0,
+            "avgT2m": 1.8,
+            "avgT3m": 1.2,
+            "totalFtm": 7,
+            "totalFta": 22,
+            "ftPer": 31.8,
+            "avgFouls": 0.7,
+            "avgPlusMinus": 11.8
           },
           {
             "name": "JOSE ESTEVEZ GONZALEZ",
@@ -3140,46 +3222,32 @@
             "avgPlusMinus": 8.0
           },
           {
-            "name": "ALEX TOMAS VIDAL",
-            "dorsal": "22",
-            "gamesPlayed": 8,
-            "avgMinutes": 24.8,
-            "avgPoints": 6.2,
-            "avgT2m": 1.8,
-            "avgT3m": 0.8,
-            "totalFtm": 4,
-            "totalFta": 16,
-            "ftPer": 25.0,
-            "avgFouls": 0.8,
-            "avgPlusMinus": 10.6
+            "name": "HUGO BLANCO CABALLERO",
+            "dorsal": "27",
+            "gamesPlayed": 10,
+            "avgMinutes": 21.2,
+            "avgPoints": 6.0,
+            "avgT2m": 1.7,
+            "avgT3m": 0.6,
+            "totalFtm": 8,
+            "totalFta": 30,
+            "ftPer": 26.7,
+            "avgFouls": 2.2,
+            "avgPlusMinus": 9.2
           },
           {
             "name": "BRUNO DA COSTA MOYA",
             "dorsal": "4",
-            "gamesPlayed": 2,
-            "avgMinutes": 25.7,
+            "gamesPlayed": 3,
+            "avgMinutes": 22.8,
             "avgPoints": 6.0,
-            "avgT2m": 1.0,
-            "avgT3m": 1.0,
+            "avgT2m": 0.7,
+            "avgT3m": 1.3,
             "totalFtm": 2,
             "totalFta": 7,
             "ftPer": 28.6,
-            "avgFouls": 1.0,
-            "avgPlusMinus": 3.0
-          },
-          {
-            "name": "HUGO BLANCO CABALLERO",
-            "dorsal": "27",
-            "gamesPlayed": 9,
-            "avgMinutes": 21.4,
-            "avgPoints": 5.7,
-            "avgT2m": 1.8,
-            "avgT3m": 0.4,
-            "totalFtm": 7,
-            "totalFta": 28,
-            "ftPer": 25.0,
-            "avgFouls": 2.1,
-            "avgPlusMinus": 8.0
+            "avgFouls": 1.3,
+            "avgPlusMinus": 3.3
           },
           {
             "name": "I.M.",
@@ -3198,44 +3266,44 @@
           {
             "name": "ALEX BELENGUER CABALLERO",
             "dorsal": "0",
-            "gamesPlayed": 9,
-            "avgMinutes": 20.4,
-            "avgPoints": 2.7,
-            "avgT2m": 0.8,
-            "avgT3m": 0.3,
+            "gamesPlayed": 10,
+            "avgMinutes": 20.2,
+            "avgPoints": 3.6,
+            "avgT2m": 1.0,
+            "avgT3m": 0.5,
             "totalFtm": 1,
-            "totalFta": 8,
-            "ftPer": 12.5,
-            "avgFouls": 1.9,
-            "avgPlusMinus": 0.6
+            "totalFta": 10,
+            "ftPer": 10.0,
+            "avgFouls": 2.1,
+            "avgPlusMinus": 1.8
+          },
+          {
+            "name": "WUYUE LIN",
+            "dorsal": "17",
+            "gamesPlayed": 9,
+            "avgMinutes": 17.1,
+            "avgPoints": 2.3,
+            "avgT2m": 0.7,
+            "avgT3m": 0.1,
+            "totalFtm": 6,
+            "totalFta": 14,
+            "ftPer": 42.9,
+            "avgFouls": 2.7,
+            "avgPlusMinus": 5.7
           },
           {
             "name": "HAONAN ZHOU",
             "dorsal": "25",
-            "gamesPlayed": 3,
-            "avgMinutes": 7.3,
-            "avgPoints": 2.3,
+            "gamesPlayed": 4,
+            "avgMinutes": 10.4,
+            "avgPoints": 2.2,
             "avgT2m": 1.0,
             "avgT3m": 0.0,
             "totalFtm": 1,
             "totalFta": 2,
             "ftPer": 50.0,
-            "avgFouls": 1.3,
-            "avgPlusMinus": 1.3
-          },
-          {
-            "name": "WUYUE LIN",
-            "dorsal": "17",
-            "gamesPlayed": 8,
-            "avgMinutes": 16.8,
-            "avgPoints": 2.1,
-            "avgT2m": 0.5,
-            "avgT3m": 0.1,
-            "totalFtm": 6,
-            "totalFta": 14,
-            "ftPer": 42.9,
-            "avgFouls": 2.8,
-            "avgPlusMinus": 3.6
+            "avgFouls": 1.5,
+            "avgPlusMinus": 3.5
           },
           {
             "name": "IKER GARCIA-TRIVIÑO LEÓN",
@@ -3287,13 +3355,13 @@
         {
           "teamId": "88841",
           "rank": "2",
-          "played": "7",
-          "won": "5",
+          "played": "8",
+          "won": "6",
           "lost": "2",
           "notPresented": "0",
-          "pointsFor": "516",
-          "pointsAgainst": "364",
-          "leaguePoints": "12",
+          "pointsFor": "609",
+          "pointsAgainst": "424",
+          "leaguePoints": "14",
           "streak": [],
           "name": "A.E. BADALONÈS - PINTURAS CORBACHO",
           "isUs": true
@@ -3313,8 +3381,22 @@
           "isUs": false
         },
         {
-          "teamId": "91621",
+          "teamId": "91629",
           "rank": "4",
+          "played": "8",
+          "won": "1",
+          "lost": "7",
+          "notPresented": "0",
+          "pointsFor": "356",
+          "pointsAgainst": "594",
+          "leaguePoints": "9",
+          "streak": [],
+          "name": "A. BÀSQUET BUFALÀ LILA",
+          "isUs": false
+        },
+        {
+          "teamId": "91621",
+          "rank": "5",
           "played": "8",
           "won": "1",
           "lost": "7",
@@ -3325,23 +3407,9 @@
           "streak": [],
           "name": "CB BOET MATARÓ TARONJA",
           "isUs": false
-        },
-        {
-          "teamId": "91629",
-          "rank": "5",
-          "played": "7",
-          "won": "1",
-          "lost": "6",
-          "notPresented": "0",
-          "pointsFor": "296",
-          "pointsAgainst": "501",
-          "leaguePoints": "8",
-          "streak": [],
-          "name": "A. BÀSQUET BUFALÀ LILA",
-          "isUs": false
         }
       ],
-      "standingsUpdatedAt": "2026-12-20T16:04:49.523920+01:00",
+      "standingsUpdatedAt": "2026-12-20T20:29:57.528139+01:00",
       "matchId": "30555",
       "date": "20/12/2026",
       "time": "16:00",
@@ -3353,36 +3421,36 @@
       "ownStanding": {
         "teamId": "88841",
         "rank": "2",
-        "played": "7",
-        "won": "5",
+        "played": "8",
+        "won": "6",
         "lost": "2",
         "notPresented": "0",
-        "pointsFor": "516",
-        "pointsAgainst": "364",
-        "leaguePoints": "12",
+        "pointsFor": "609",
+        "pointsAgainst": "424",
+        "leaguePoints": "14",
         "streak": []
       },
       "opponentStanding": {
         "teamId": "91629",
-        "rank": "5",
-        "played": "7",
+        "rank": "4",
+        "played": "8",
         "won": "1",
-        "lost": "6",
+        "lost": "7",
         "notPresented": "0",
-        "pointsFor": "296",
-        "pointsAgainst": "501",
-        "leaguePoints": "8",
+        "pointsFor": "356",
+        "pointsAgainst": "594",
+        "leaguePoints": "9",
         "streak": []
       },
       "opponentSeason": {
         "season": "2026-2027",
         "category": "C.T. CADET MASCULÍ PROMOCIÓ",
         "venueName": "PAVELLO POLIESPORTIU BUFALA",
-        "gamesPlayed": 7,
+        "gamesPlayed": 8,
         "wins": 1,
-        "losses": 6,
-        "avgPointsFor": 42.3,
-        "avgPointsAgainst": 71.6,
+        "losses": 7,
+        "avgPointsFor": 44.5,
+        "avgPointsAgainst": 74.3,
         "topScorers": [],
         "roster": []
       }
@@ -3474,7 +3542,7 @@
           "isUs": false
         }
       ],
-      "standingsUpdatedAt": "2026-12-20T16:04:59.612348+01:00"
+      "standingsUpdatedAt": "2026-12-20T20:30:07.443428+01:00"
     },
     "preinfantil-masc": {
       "standings": [
@@ -3549,7 +3617,7 @@
           "isUs": false
         }
       ],
-      "standingsUpdatedAt": "2026-12-20T16:05:02.227860+01:00",
+      "standingsUpdatedAt": "2026-12-20T20:30:10.016264+01:00",
       "matchId": "32337",
       "date": "20/12/2026",
       "time": "09:00",
@@ -3668,7 +3736,7 @@
           "isUs": false
         }
       ],
-      "standingsUpdatedAt": "2026-12-20T16:05:12.436158+01:00",
+      "standingsUpdatedAt": "2026-12-20T20:30:20.007261+01:00",
       "matchId": "44416",
       "date": "27/12/2026",
       "time": "08:45",
@@ -3777,7 +3845,7 @@
           "isUs": false
         }
       ],
-      "standingsUpdatedAt": "2026-12-20T16:05:14.940299+01:00"
+      "standingsUpdatedAt": "2026-12-20T20:30:22.530313+01:00"
     },
     "premini-vermell-masc": {
       "standings": [
@@ -3852,13 +3920,33 @@
           "isUs": false
         }
       ],
-      "standingsUpdatedAt": "2026-12-20T16:05:17.733913+01:00"
+      "standingsUpdatedAt": "2026-12-20T20:30:25.044744+01:00"
     },
     "senior-fem": {
       "standings": [
         {
-          "teamId": "88501",
+          "teamId": "89514",
           "rank": "1",
+          "played": "10",
+          "won": "10",
+          "lost": "0",
+          "notPresented": "0",
+          "pointsFor": "611",
+          "pointsAgainst": "429",
+          "leaguePoints": "20",
+          "streak": [
+            "win",
+            "win",
+            "win",
+            "win",
+            "win"
+          ],
+          "name": "AE MINGUELLA B - PURE CUISINE",
+          "isUs": false
+        },
+        {
+          "teamId": "88501",
+          "rank": "2",
           "played": "10",
           "won": "9",
           "lost": "1",
@@ -3874,26 +3962,6 @@
             "win"
           ],
           "name": "EL RACÓ DE LA BODEGA - AECAM",
-          "isUs": false
-        },
-        {
-          "teamId": "89514",
-          "rank": "2",
-          "played": "9",
-          "won": "9",
-          "lost": "0",
-          "notPresented": "0",
-          "pointsFor": "549",
-          "pointsAgainst": "384",
-          "leaguePoints": "18",
-          "streak": [
-            "win",
-            "win",
-            "win",
-            "win",
-            "loss"
-          ],
-          "name": "AE MINGUELLA B - PURE CUISINE",
           "isUs": false
         },
         {
@@ -3919,19 +3987,19 @@
         {
           "teamId": "91390",
           "rank": "4",
-          "played": "9",
-          "won": "7",
+          "played": "10",
+          "won": "8",
           "lost": "2",
           "notPresented": "0",
-          "pointsFor": "485",
-          "pointsAgainst": "472",
-          "leaguePoints": "16",
+          "pointsFor": "569",
+          "pointsAgainst": "504",
+          "leaguePoints": "18",
           "streak": [
             "win",
             "win",
             "loss",
             "win",
-            "loss"
+            "win"
           ],
           "name": "INMOCAT UER PINEDA",
           "isUs": false
@@ -3997,8 +4065,28 @@
           "isUs": false
         },
         {
-          "teamId": "91749",
+          "teamId": "88840",
           "rank": "8",
+          "played": "10",
+          "won": "3",
+          "lost": "7",
+          "notPresented": "0",
+          "pointsFor": "465",
+          "pointsAgainst": "556",
+          "leaguePoints": "13",
+          "streak": [
+            "win",
+            "loss",
+            "win",
+            "loss",
+            "loss"
+          ],
+          "name": "A.E. BADALONÈS - PINTURAS CORBACHO",
+          "isUs": true
+        },
+        {
+          "teamId": "91749",
+          "rank": "9",
           "played": "8",
           "won": "4",
           "lost": "4",
@@ -4018,7 +4106,7 @@
         },
         {
           "teamId": "89350",
-          "rank": "9",
+          "rank": "10",
           "played": "8",
           "won": "4",
           "lost": "4",
@@ -4038,7 +4126,7 @@
         },
         {
           "teamId": "90900",
-          "rank": "10",
+          "rank": "11",
           "played": "10",
           "won": "2",
           "lost": "8",
@@ -4055,26 +4143,6 @@
           ],
           "name": "UB MIR",
           "isUs": false
-        },
-        {
-          "teamId": "88840",
-          "rank": "11",
-          "played": "9",
-          "won": "3",
-          "lost": "6",
-          "notPresented": "0",
-          "pointsFor": "420",
-          "pointsAgainst": "494",
-          "leaguePoints": "12",
-          "streak": [
-            "win",
-            "loss",
-            "win",
-            "loss",
-            "loss"
-          ],
-          "name": "A.E. BADALONÈS - PINTURAS CORBACHO",
-          "isUs": true
         },
         {
           "teamId": "89964",
@@ -4099,13 +4167,13 @@
         {
           "teamId": "93785",
           "rank": "13",
-          "played": "9",
+          "played": "10",
           "won": "0",
-          "lost": "9",
+          "lost": "10",
           "notPresented": "0",
-          "pointsFor": "270",
-          "pointsAgainst": "635",
-          "leaguePoints": "9",
+          "pointsFor": "302",
+          "pointsAgainst": "719",
+          "leaguePoints": "10",
           "streak": [
             "loss",
             "loss",
@@ -4117,7 +4185,7 @@
           "isUs": false
         }
       ],
-      "standingsUpdatedAt": "2026-12-20T16:05:20.334926+01:00",
+      "standingsUpdatedAt": "2026-12-20T20:30:27.666156+01:00",
       "matchId": "14930",
       "date": "20/12/2026",
       "time": "17:45",
@@ -4128,14 +4196,14 @@
       "venueAddress": "ROSSINI, S/N",
       "ownStanding": {
         "teamId": "88840",
-        "rank": "11",
-        "played": "9",
+        "rank": "8",
+        "played": "10",
         "won": "3",
-        "lost": "6",
+        "lost": "7",
         "notPresented": "0",
-        "pointsFor": "420",
-        "pointsAgainst": "494",
-        "leaguePoints": "12",
+        "pointsFor": "465",
+        "pointsAgainst": "556",
+        "leaguePoints": "13",
         "streak": [
           "win",
           "loss",
@@ -4146,31 +4214,48 @@
       },
       "opponentStanding": {
         "teamId": "89514",
-        "rank": "2",
-        "played": "9",
-        "won": "9",
+        "rank": "1",
+        "played": "10",
+        "won": "10",
         "lost": "0",
         "notPresented": "0",
-        "pointsFor": "549",
-        "pointsAgainst": "384",
-        "leaguePoints": "18",
+        "pointsFor": "611",
+        "pointsAgainst": "429",
+        "leaguePoints": "20",
         "streak": [
           "win",
           "win",
           "win",
           "win",
-          "loss"
+          "win"
         ]
       },
+      "opponentTopScorers": [
+        {
+          "name": "LAIA GONZALEZ VILA",
+          "dorsal": "00",
+          "points": 13
+        },
+        {
+          "name": "NOA GONZALEZ ROVIRA",
+          "dorsal": "1",
+          "points": 12
+        },
+        {
+          "name": "ELISABETH BELTRAN ESPADA",
+          "dorsal": "6",
+          "points": 10
+        }
+      ],
       "opponentSeason": {
         "season": "2026-2027",
         "category": "2A. TERRITORIAL SÈNIOR FEMENÍ",
         "venueName": "POLIESPORTIU CASAGEMAS - ALBERT ESTEVE",
-        "gamesPlayed": 9,
-        "wins": 9,
+        "gamesPlayed": 10,
+        "wins": 10,
         "losses": 0,
-        "avgPointsFor": 61.0,
-        "avgPointsAgainst": 42.7,
+        "avgPointsFor": 61.1,
+        "avgPointsAgainst": 42.9,
         "topScorers": [
           {
             "name": "MARIONA RIBO MARTINEZ",
@@ -4193,14 +4278,14 @@
           {
             "name": "EMMA NUALART MUÑOZ",
             "dorsal": "25",
-            "gamesPlayed": 8,
-            "avgPoints": 8.1
+            "gamesPlayed": 9,
+            "avgPoints": 8.3
           },
           {
             "name": "NOA GONZALEZ ROVIRA",
             "dorsal": "1",
-            "gamesPlayed": 7,
-            "avgPoints": 7.6
+            "gamesPlayed": 8,
+            "avgPoints": 8.1
           }
         ],
         "roster": [
@@ -4249,58 +4334,72 @@
           {
             "name": "EMMA NUALART MUÑOZ",
             "dorsal": "25",
-            "gamesPlayed": 8,
-            "avgMinutes": 20.8,
-            "avgPoints": 8.1,
-            "avgT2m": 1.9,
-            "avgT3m": 0.8,
-            "totalFtm": 17,
-            "totalFta": 27,
-            "ftPer": 63.0,
+            "gamesPlayed": 9,
+            "avgMinutes": 21.0,
+            "avgPoints": 8.3,
+            "avgT2m": 2.0,
+            "avgT3m": 0.7,
+            "totalFtm": 21,
+            "totalFta": 33,
+            "ftPer": 63.6,
             "avgFouls": 1.0,
-            "avgPlusMinus": 7.9
+            "avgPlusMinus": 8.2
           },
           {
             "name": "NOA GONZALEZ ROVIRA",
             "dorsal": "1",
-            "gamesPlayed": 7,
-            "avgMinutes": 17.6,
-            "avgPoints": 7.6,
-            "avgT2m": 1.1,
-            "avgT3m": 1.3,
-            "totalFtm": 10,
-            "totalFta": 20,
-            "ftPer": 50.0,
-            "avgFouls": 3.7,
-            "avgPlusMinus": 6.6
+            "gamesPlayed": 8,
+            "avgMinutes": 17.7,
+            "avgPoints": 8.1,
+            "avgT2m": 1.5,
+            "avgT3m": 1.2,
+            "totalFtm": 11,
+            "totalFta": 21,
+            "ftPer": 52.4,
+            "avgFouls": 3.6,
+            "avgPlusMinus": 6.9
           },
           {
             "name": "ELISABETH BELTRAN ESPADA",
             "dorsal": "6",
-            "gamesPlayed": 9,
-            "avgMinutes": 26.3,
-            "avgPoints": 7.2,
+            "gamesPlayed": 10,
+            "avgMinutes": 26.1,
+            "avgPoints": 7.5,
             "avgT2m": 1.6,
-            "avgT3m": 0.9,
+            "avgT3m": 1.0,
             "totalFtm": 13,
-            "totalFta": 23,
-            "ftPer": 56.5,
-            "avgFouls": 1.7,
-            "avgPlusMinus": 11.9
+            "totalFta": 24,
+            "ftPer": 54.2,
+            "avgFouls": 1.8,
+            "avgPlusMinus": 11.3
           },
           {
-            "name": "MARIA SIERRA RODRIGUEZ MOLTALBAN",
-            "dorsal": "8",
-            "gamesPlayed": 8,
-            "avgMinutes": 25.0,
-            "avgPoints": 6.6,
-            "avgT2m": 2.4,
+            "name": "CRISTINA MUÑOZ-RAMOS PASCUET",
+            "dorsal": "4",
+            "gamesPlayed": 4,
+            "avgMinutes": 15.1,
+            "avgPoints": 6.5,
+            "avgT2m": 2.2,
             "avgT3m": 0.2,
-            "totalFtm": 9,
-            "totalFta": 15,
-            "ftPer": 60.0,
-            "avgFouls": 2.1,
-            "avgPlusMinus": 11.4
+            "totalFtm": 5,
+            "totalFta": 10,
+            "ftPer": 50.0,
+            "avgFouls": 2.8,
+            "avgPlusMinus": 2.8
+          },
+          {
+            "name": "LAIA GONZALEZ VILA",
+            "dorsal": "00",
+            "gamesPlayed": 9,
+            "avgMinutes": 20.0,
+            "avgPoints": 6.4,
+            "avgT2m": 2.0,
+            "avgT3m": 0.6,
+            "totalFtm": 7,
+            "totalFta": 10,
+            "ftPer": 70.0,
+            "avgFouls": 2.2,
+            "avgPlusMinus": 13.0
           },
           {
             "name": "ELISSA BARROS GARCIA",
@@ -4317,46 +4416,32 @@
             "avgPlusMinus": 13.3
           },
           {
+            "name": "MARIA SIERRA RODRIGUEZ MOLTALBAN",
+            "dorsal": "8",
+            "gamesPlayed": 9,
+            "avgMinutes": 25.2,
+            "avgPoints": 6.3,
+            "avgT2m": 2.2,
+            "avgT3m": 0.2,
+            "totalFtm": 11,
+            "totalFta": 17,
+            "ftPer": 64.7,
+            "avgFouls": 1.9,
+            "avgPlusMinus": 11.2
+          },
+          {
             "name": "MARIONA FERRER RIBA",
             "dorsal": "9",
-            "gamesPlayed": 7,
-            "avgMinutes": 25.8,
-            "avgPoints": 6.3,
-            "avgT2m": 3.1,
+            "gamesPlayed": 8,
+            "avgMinutes": 25.2,
+            "avgPoints": 5.5,
+            "avgT2m": 2.8,
             "avgT3m": 0.0,
             "totalFtm": 0,
             "totalFta": 5,
             "ftPer": 0.0,
-            "avgFouls": 2.3,
-            "avgPlusMinus": 16.6
-          },
-          {
-            "name": "CRISTINA MUÑOZ-RAMOS PASCUET",
-            "dorsal": "4",
-            "gamesPlayed": 3,
-            "avgMinutes": 14.9,
-            "avgPoints": 6.0,
-            "avgT2m": 2.0,
-            "avgT3m": 0.3,
-            "totalFtm": 3,
-            "totalFta": 8,
-            "ftPer": 37.5,
-            "avgFouls": 2.7,
-            "avgPlusMinus": 1.7
-          },
-          {
-            "name": "LAIA GONZALEZ VILA",
-            "dorsal": "00",
-            "gamesPlayed": 8,
-            "avgMinutes": 19.5,
-            "avgPoints": 5.6,
-            "avgT2m": 2.0,
-            "avgT3m": 0.4,
-            "totalFtm": 4,
-            "totalFta": 6,
-            "ftPer": 66.7,
             "avgFouls": 2.2,
-            "avgPlusMinus": 13.2
+            "avgPlusMinus": 15.2
           },
           {
             "name": "EULALIA VENTURA PEREZ",
@@ -4387,20 +4472,6 @@
             "avgPlusMinus": 17.0
           },
           {
-            "name": "JUDIT GRIÑO ARTAU",
-            "dorsal": "7",
-            "gamesPlayed": 9,
-            "avgMinutes": 19.0,
-            "avgPoints": 4.4,
-            "avgT2m": 1.8,
-            "avgT3m": 0.0,
-            "totalFtm": 8,
-            "totalFta": 11,
-            "ftPer": 72.7,
-            "avgFouls": 1.1,
-            "avgPlusMinus": 8.9
-          },
-          {
             "name": "CARLA GARCIA VEGAS",
             "dorsal": "35",
             "gamesPlayed": 3,
@@ -4415,32 +4486,46 @@
             "avgPlusMinus": 3.7
           },
           {
+            "name": "JUDIT GRIÑO ARTAU",
+            "dorsal": "7",
+            "gamesPlayed": 10,
+            "avgMinutes": 18.7,
+            "avgPoints": 4.0,
+            "avgT2m": 1.6,
+            "avgT3m": 0.0,
+            "totalFtm": 8,
+            "totalFta": 11,
+            "ftPer": 72.7,
+            "avgFouls": 1.0,
+            "avgPlusMinus": 8.8
+          },
+          {
             "name": "JUDIT FONT GONZÁLEZ",
             "dorsal": "14",
-            "gamesPlayed": 9,
-            "avgMinutes": 17.3,
-            "avgPoints": 3.6,
+            "gamesPlayed": 10,
+            "avgMinutes": 17.5,
+            "avgPoints": 3.5,
             "avgT2m": 1.2,
             "avgT3m": 0.0,
-            "totalFtm": 10,
-            "totalFta": 19,
-            "ftPer": 52.6,
+            "totalFtm": 11,
+            "totalFta": 21,
+            "ftPer": 52.4,
             "avgFouls": 2.0,
-            "avgPlusMinus": 3.3
+            "avgPlusMinus": 4.1
           },
           {
             "name": "MAR GRAU DELGADO",
             "dorsal": "12",
-            "gamesPlayed": 3,
-            "avgMinutes": 11.9,
+            "gamesPlayed": 4,
+            "avgMinutes": 12.3,
             "avgPoints": 2.0,
-            "avgT2m": 1.0,
+            "avgT2m": 0.8,
             "avgT3m": 0.0,
-            "totalFtm": 0,
-            "totalFta": 0,
-            "ftPer": 0.0,
-            "avgFouls": 0.3,
-            "avgPlusMinus": 0.3
+            "totalFtm": 2,
+            "totalFta": 2,
+            "ftPer": 100.0,
+            "avgFouls": 0.5,
+            "avgPlusMinus": 2.0
           }
         ]
       }
@@ -4448,8 +4533,28 @@
     "u25-fem": {
       "standings": [
         {
-          "teamId": "89498",
+          "teamId": "89831",
           "rank": "1",
+          "played": "11",
+          "won": "10",
+          "lost": "1",
+          "notPresented": "0",
+          "pointsFor": "666",
+          "pointsAgainst": "415",
+          "leaguePoints": "21",
+          "streak": [
+            "win",
+            "win",
+            "win",
+            "win",
+            "win"
+          ],
+          "name": "CLUB BÀSQUET ARGENTONA",
+          "isUs": false
+        },
+        {
+          "teamId": "89498",
+          "rank": "2",
           "played": "10",
           "won": "10",
           "lost": "0",
@@ -4465,26 +4570,6 @@
             "win"
           ],
           "name": "AE MINGUELLA - PURE CUISINE",
-          "isUs": false
-        },
-        {
-          "teamId": "89831",
-          "rank": "2",
-          "played": "10",
-          "won": "9",
-          "lost": "1",
-          "notPresented": "0",
-          "pointsFor": "608",
-          "pointsAgainst": "375",
-          "leaguePoints": "19",
-          "streak": [
-            "win",
-            "win",
-            "win",
-            "win",
-            "loss"
-          ],
-          "name": "CLUB BÀSQUET ARGENTONA",
           "isUs": false
         },
         {
@@ -4528,8 +4613,28 @@
           "isUs": false
         },
         {
-          "teamId": "91349",
+          "teamId": "89874",
           "rank": "5",
+          "played": "11",
+          "won": "4",
+          "lost": "7",
+          "notPresented": "0",
+          "pointsFor": "430",
+          "pointsAgainst": "532",
+          "leaguePoints": "15",
+          "streak": [
+            "loss",
+            "loss",
+            "win",
+            "loss",
+            "loss"
+          ],
+          "name": "JESUÏTES CASP",
+          "isUs": false
+        },
+        {
+          "teamId": "91349",
+          "rank": "6",
           "played": "10",
           "won": "4",
           "lost": "6",
@@ -4549,7 +4654,7 @@
         },
         {
           "teamId": "93817",
-          "rank": "6",
+          "rank": "7",
           "played": "9",
           "won": "5",
           "lost": "4",
@@ -4565,26 +4670,6 @@
             "loss"
           ],
           "name": "GREENPOWERMONITOR CB LA SALLE HORTA",
-          "isUs": false
-        },
-        {
-          "teamId": "89874",
-          "rank": "7",
-          "played": "10",
-          "won": "4",
-          "lost": "6",
-          "notPresented": "0",
-          "pointsFor": "390",
-          "pointsAgainst": "474",
-          "leaguePoints": "14",
-          "streak": [
-            "loss",
-            "loss",
-            "win",
-            "loss",
-            "loss"
-          ],
-          "name": "JESUÏTES CASP",
           "isUs": false
         },
         {
@@ -4688,7 +4773,7 @@
           "isUs": false
         }
       ],
-      "standingsUpdatedAt": "2026-12-20T16:05:30.445427+01:00",
+      "standingsUpdatedAt": "2026-12-20T20:30:44.903262+01:00",
       "matchId": "19669",
       "date": "20/12/2026",
       "time": "19:30",
@@ -5047,7 +5132,7 @@
           "isUs": false
         }
       ],
-      "standingsUpdatedAt": "2026-12-20T16:05:40.939509+01:00"
+      "standingsUpdatedAt": "2026-12-20T20:30:55.030754+01:00"
     },
     "mini-negre-fem": {
       "standings": [
@@ -5136,7 +5221,7 @@
           "isUs": false
         }
       ],
-      "standingsUpdatedAt": "2026-12-20T16:05:43.695010+01:00"
+      "standingsUpdatedAt": "2026-12-20T20:30:57.612107+01:00"
     },
     "mini-vermell-fem": {
       "standings": [
@@ -5211,7 +5296,7 @@
           "isUs": true
         }
       ],
-      "standingsUpdatedAt": "2026-12-20T16:05:46.241990+01:00"
+      "standingsUpdatedAt": "2026-12-20T20:31:00.236524+01:00"
     }
   }
 }
